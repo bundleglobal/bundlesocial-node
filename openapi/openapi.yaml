@@ -637,6 +637,8 @@ paths:
                     type: integer
                     minimum: 0
                     maximum: 168
+                  requireMfa:
+                    type: boolean
                   createdAt:
                     type: string
                     format: date-time
@@ -980,6 +982,7 @@ paths:
                   - showVerboseErrors
                   - disconnectCheckEnabled
                   - deleteAccountAfter
+                  - requireMfa
                   - createdAt
                   - updatedAt
                   - createdBy
@@ -3041,6 +3044,8 @@ paths:
                         type: integer
                         minimum: 0
                         maximum: 168
+                      requireMfa:
+                        type: boolean
                       createdAt:
                         type: string
                         format: date-time
@@ -3065,6 +3070,7 @@ paths:
                       - showVerboseErrors
                       - disconnectCheckEnabled
                       - deleteAccountAfter
+                      - requireMfa
                       - createdAt
                       - updatedAt
                   createdBy:
@@ -4413,6 +4419,8 @@ paths:
                               type: integer
                               minimum: 0
                               maximum: 168
+                            requireMfa:
+                              type: boolean
                             createdAt:
                               type: string
                               format: date-time
@@ -4437,6 +4445,7 @@ paths:
                             - showVerboseErrors
                             - disconnectCheckEnabled
                             - deleteAccountAfter
+                            - requireMfa
                             - createdAt
                             - updatedAt
                         createdBy:
@@ -15967,11 +15976,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -16028,6 +16035,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -18496,11 +18520,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -18557,6 +18579,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -21021,11 +21060,9 @@ paths:
                           nullable: true
                         eventStartDate:
                           type: string
-                          format: date-time
                           nullable: true
                         eventEndDate:
                           type: string
-                          format: date-time
                           nullable: true
                         offerCouponCode:
                           type: string
@@ -21082,6 +21119,23 @@ paths:
                             - TWO_DAYS
                             - THREE_DAYS
                             - ONE_WEEK
+                          nullable: true
+                        link:
+                          type: string
+                          nullable: true
+                        linkStickerText:
+                          type: string
+                          nullable: true
+                        linkStickerPlacement:
+                          type: object
+                          properties:
+                            centerX:
+                              type: number
+                            centerY:
+                              type: number
+                          required:
+                            - centerX
+                            - centerY
                           nullable: true
                       nullable: true
                 firstComment:
@@ -22218,11 +22272,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -22279,6 +22331,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -24451,11 +24520,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -24512,6 +24579,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -26734,11 +26818,9 @@ paths:
                                   nullable: true
                                 eventStartDate:
                                   type: string
-                                  format: date-time
                                   nullable: true
                                 eventEndDate:
                                   type: string
-                                  format: date-time
                                   nullable: true
                                 offerCouponCode:
                                   type: string
@@ -26795,6 +26877,23 @@ paths:
                                     - TWO_DAYS
                                     - THREE_DAYS
                                     - ONE_WEEK
+                                  nullable: true
+                                link:
+                                  type: string
+                                  nullable: true
+                                linkStickerText:
+                                  type: string
+                                  nullable: true
+                                linkStickerPlacement:
+                                  type: object
+                                  properties:
+                                    centerX:
+                                      type: number
+                                    centerY:
+                                      type: number
+                                  required:
+                                    - centerX
+                                    - centerY
                                   nullable: true
                               nullable: true
                         error:
@@ -29224,11 +29323,9 @@ paths:
                           nullable: true
                         eventStartDate:
                           type: string
-                          format: date-time
                           nullable: true
                         eventEndDate:
                           type: string
-                          format: date-time
                           nullable: true
                         offerCouponCode:
                           type: string
@@ -29285,6 +29382,23 @@ paths:
                             - TWO_DAYS
                             - THREE_DAYS
                             - ONE_WEEK
+                          nullable: true
+                        link:
+                          type: string
+                          nullable: true
+                        linkStickerText:
+                          type: string
+                          nullable: true
+                        linkStickerPlacement:
+                          type: object
+                          properties:
+                            centerX:
+                              type: number
+                            centerY:
+                              type: number
+                          required:
+                            - centerX
+                            - centerY
                           nullable: true
                       nullable: true
                 firstComment:
@@ -30428,11 +30542,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -30489,6 +30601,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -32662,11 +32791,9 @@ paths:
                             nullable: true
                           eventStartDate:
                             type: string
-                            format: date-time
                             nullable: true
                           eventEndDate:
                             type: string
-                            format: date-time
                             nullable: true
                           offerCouponCode:
                             type: string
@@ -32723,6 +32850,23 @@ paths:
                               - TWO_DAYS
                               - THREE_DAYS
                               - ONE_WEEK
+                            nullable: true
+                          link:
+                            type: string
+                            nullable: true
+                          linkStickerText:
+                            type: string
+                            nullable: true
+                          linkStickerPlacement:
+                            type: object
+                            properties:
+                              centerX:
+                                type: number
+                              centerY:
+                                type: number
+                            required:
+                              - centerX
+                              - centerY
                             nullable: true
                         nullable: true
                   error:
@@ -35974,11 +36118,9 @@ paths:
                                 nullable: true
                               eventStartDate:
                                 type: string
-                                format: date-time
                                 nullable: true
                               eventEndDate:
                                 type: string
-                                format: date-time
                                 nullable: true
                               offerCouponCode:
                                 type: string
@@ -36035,6 +36177,23 @@ paths:
                                   - TWO_DAYS
                                   - THREE_DAYS
                                   - ONE_WEEK
+                                nullable: true
+                              link:
+                                type: string
+                                nullable: true
+                              linkStickerText:
+                                type: string
+                                nullable: true
+                              linkStickerPlacement:
+                                type: object
+                                properties:
+                                  centerX:
+                                    type: number
+                                  centerY:
+                                    type: number
+                                required:
+                                  - centerX
+                                  - centerY
                                 nullable: true
                             nullable: true
                       error:
@@ -38797,11 +38956,9 @@ paths:
                                 nullable: true
                               eventStartDate:
                                 type: string
-                                format: date-time
                                 nullable: true
                               eventEndDate:
                                 type: string
-                                format: date-time
                                 nullable: true
                               offerCouponCode:
                                 type: string
@@ -38858,6 +39015,23 @@ paths:
                                   - TWO_DAYS
                                   - THREE_DAYS
                                   - ONE_WEEK
+                                nullable: true
+                              link:
+                                type: string
+                                nullable: true
+                              linkStickerText:
+                                type: string
+                                nullable: true
+                              linkStickerPlacement:
+                                type: object
+                                properties:
+                                  centerX:
+                                    type: number
+                                  centerY:
+                                    type: number
+                                required:
+                                  - centerX
+                                  - centerY
                                 nullable: true
                             nullable: true
                       error:
@@ -105672,6 +105846,310 @@ paths:
                       values: RECONNECT_REQUIRED.
                 required:
                   - message
+  /api/v1/misc/instagram/tagged-media:
+    get:
+      description: >-
+        Returns public posts by other accounts in which the team's Instagram
+        account is tagged (Instagram's `/tags` edge), newest first. Works for
+        both connection methods. Caption @mentions without a photo tag are not
+        included. Private media is never returned.
+      summary: List media the Instagram account is tagged in
+      tags:
+        - misc
+      parameters:
+        - name: cursor
+          in: query
+          schema:
+            type: string
+            nullable: true
+        - name: teamId
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: limit
+          in: query
+          description: Page size, up to 100. Default 25.
+          schema:
+            default: 25
+            type: integer
+            minimum: 1
+            maximum: 100
+      operationId: misc.instagram.getTaggedMedia
+      responses:
+        '200':
+          description: '200'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                          description: Instagram Media ID
+                        username:
+                          type: string
+                          nullable: true
+                          description: Username of the account that posted the media
+                        caption:
+                          type: string
+                          nullable: true
+                        mediaType:
+                          type: string
+                          nullable: true
+                          description: IMAGE, VIDEO or CAROUSEL_ALBUM
+                        mediaUrl:
+                          type: string
+                          nullable: true
+                          description: >-
+                            Omitted by Instagram for some videos (licensed
+                            audio, downloads off)
+                        permalink:
+                          type: string
+                          nullable: true
+                        timestamp:
+                          type: string
+                          nullable: true
+                        likeCount:
+                          type: number
+                          nullable: true
+                          description: Omitted when the owner hides like counts
+                        commentsCount:
+                          type: number
+                          nullable: true
+                      required:
+                        - id
+                  nextCursor:
+                    type: string
+                    description: >-
+                      Pass back as `cursor` for the next page; null on the last
+                      page
+                    nullable: true
+                required:
+                  - items
+                  - nextCursor
+        '400':
+          description: '400'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                  issues:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        code:
+                          type: string
+                          enum:
+                            - invalid_type
+                            - invalid_literal
+                            - custom
+                            - invalid_union
+                            - invalid_union_discriminator
+                            - invalid_enum_value
+                            - unrecognized_keys
+                            - invalid_arguments
+                            - invalid_return_type
+                            - invalid_date
+                            - invalid_string
+                            - too_small
+                            - too_big
+                            - invalid_intersection_types
+                            - not_multiple_of
+                            - not_finite
+                          nullable: true
+                        message:
+                          type: string
+                        path:
+                          type: array
+                          items:
+                            oneOf:
+                              - type: string
+                              - type: number
+                          nullable: true
+                      required:
+                        - message
+                    nullable: true
+                required:
+                  - message
+        '401':
+          description: '401'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '403':
+          description: '403'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '404':
+          description: '404'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '429':
+          description: '429'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '500':
+          description: '500'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '502':
+          description: '502'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '503':
+          description: '503'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '504':
+          description: '504'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
   /api/v1/misc/instagram/locations:
     get:
       description: >-
@@ -106864,6 +107342,288 @@ paths:
                         - name
                 required:
                   - items
+        '400':
+          description: '400'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                  issues:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        code:
+                          type: string
+                          enum:
+                            - invalid_type
+                            - invalid_literal
+                            - custom
+                            - invalid_union
+                            - invalid_union_discriminator
+                            - invalid_enum_value
+                            - unrecognized_keys
+                            - invalid_arguments
+                            - invalid_return_type
+                            - invalid_date
+                            - invalid_string
+                            - too_small
+                            - too_big
+                            - invalid_intersection_types
+                            - not_multiple_of
+                            - not_finite
+                          nullable: true
+                        message:
+                          type: string
+                        path:
+                          type: array
+                          items:
+                            oneOf:
+                              - type: string
+                              - type: number
+                          nullable: true
+                      required:
+                        - message
+                    nullable: true
+                required:
+                  - message
+        '401':
+          description: '401'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '403':
+          description: '403'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '404':
+          description: '404'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '429':
+          description: '429'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '500':
+          description: '500'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '502':
+          description: '502'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '503':
+          description: '503'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '504':
+          description: '504'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+  /api/v1/misc/facebook/tagged-posts:
+    get:
+      description: >-
+        Returns public posts in which the team's Facebook Page is tagged (the
+        Page's `/tagged` edge), newest first. The author is not returned:
+        Facebook only exposes it to the person who wrote the post.
+      summary: List posts the Facebook Page is tagged in
+      tags:
+        - misc
+      parameters:
+        - name: cursor
+          in: query
+          schema:
+            type: string
+            nullable: true
+        - name: teamId
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: limit
+          in: query
+          description: Page size, up to 100. Default 25.
+          schema:
+            default: 25
+            type: integer
+            minimum: 1
+            maximum: 100
+      operationId: misc.facebook.getTaggedPosts
+      responses:
+        '200':
+          description: '200'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                          description: Facebook post ID
+                        message:
+                          type: string
+                          nullable: true
+                        createdTime:
+                          type: string
+                          nullable: true
+                        permalinkUrl:
+                          type: string
+                          nullable: true
+                      required:
+                        - id
+                  nextCursor:
+                    type: string
+                    description: >-
+                      Pass back as `cursor` for the next page; null on the last
+                      page
+                    nullable: true
+                required:
+                  - items
+                  - nextCursor
         '400':
           description: '400'
           content:
@@ -113294,8 +114054,8 @@ paths:
     get:
       description: >-
         Returns the topics trending on Threads in the United States or Japan.
-        Trends change at most once an hour. Search a trend's title with GET
-        /comment/discover/threads to find posts about it.
+        Trends change at most once an hour. Get the posts of a trend with GET
+        /threads/trending/posts.
       summary: Get trending Threads topics
       tags:
         - misc
@@ -113338,6 +114098,293 @@ paths:
                       required:
                         - trendId
                         - title
+                required:
+                  - items
+        '400':
+          description: '400'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                  issues:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        code:
+                          type: string
+                          enum:
+                            - invalid_type
+                            - invalid_literal
+                            - custom
+                            - invalid_union
+                            - invalid_union_discriminator
+                            - invalid_enum_value
+                            - unrecognized_keys
+                            - invalid_arguments
+                            - invalid_return_type
+                            - invalid_date
+                            - invalid_string
+                            - too_small
+                            - too_big
+                            - invalid_intersection_types
+                            - not_multiple_of
+                            - not_finite
+                          nullable: true
+                        message:
+                          type: string
+                        path:
+                          type: array
+                          items:
+                            oneOf:
+                              - type: string
+                              - type: number
+                          nullable: true
+                      required:
+                        - message
+                    nullable: true
+                required:
+                  - message
+        '401':
+          description: '401'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '403':
+          description: '403'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '404':
+          description: '404'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '429':
+          description: '429'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '500':
+          description: '500'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '502':
+          description: '502'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '503':
+          description: '503'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+        '504':
+          description: '504'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  statusCode:
+                    type: number
+                    nullable: true
+                  message:
+                    type: string
+                  type:
+                    type: string
+                    nullable: true
+                    description: >-
+                      Machine-readable error type on some 4xx responses. Current
+                      values: RECONNECT_REQUIRED.
+                required:
+                  - message
+  /api/v1/misc/threads/trending/posts:
+    get:
+      description: >-
+        Returns the top or most recent public posts of a trend from GET
+        /threads/trending. Trend posts are for display only: they cannot be
+        replied to through Bundle.
+      summary: Get posts of a trending Threads topic
+      tags:
+        - misc
+      parameters:
+        - name: teamId
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: trendId
+          in: query
+          description: Trend ID from GET /threads/trending.
+          required: true
+          schema:
+            type: string
+            pattern: ^\d+$
+        - name: postType
+          in: query
+          description: Top or most recent posts of the trend.
+          schema:
+            default: TOP
+            type: string
+            enum:
+              - TOP
+              - RECENT
+      operationId: misc.threads.getTrendPosts
+      responses:
+        '200':
+          description: '200'
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                        username:
+                          type: string
+                          nullable: true
+                        text:
+                          type: string
+                          nullable: true
+                        mediaType:
+                          type: string
+                          nullable: true
+                        mediaUrl:
+                          type: string
+                          nullable: true
+                        permalink:
+                          type: string
+                          nullable: true
+                        publishedAt:
+                          type: string
+                          nullable: true
+                          description: ISO 8601 time the post was published.
+                      required:
+                        - id
                 required:
                   - items
         '400':

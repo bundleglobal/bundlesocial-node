@@ -125,6 +125,7 @@ export type OrganizationGetOrganizationResponse = {
     showVerboseErrors: boolean;
     disconnectCheckEnabled: boolean;
     deleteAccountAfter: number;
+    requireMfa: boolean;
     createdAt: string | null;
     updatedAt: string | null;
     deletedAt?: string | null;
@@ -376,6 +377,7 @@ export type TeamGetTeamResponse = {
         showVerboseErrors: boolean;
         disconnectCheckEnabled: boolean;
         deleteAccountAfter: number;
+        requireMfa: boolean;
         createdAt: string | null;
         updatedAt: string | null;
         deletedAt?: string | null;
@@ -604,6 +606,7 @@ export type TeamGetListResponse = {
             showVerboseErrors: boolean;
             disconnectCheckEnabled: boolean;
             deleteAccountAfter: number;
+            requireMfa: boolean;
             createdAt: string | null;
             updatedAt: string | null;
             deletedAt?: string | null;
@@ -2279,6 +2282,12 @@ export type PostGetByReferenceKeyResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -3161,6 +3170,12 @@ export type PostGetResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -4041,6 +4056,12 @@ export type PostUpdateData = {
                 locale?: string | null;
                 skipSaveToProfile?: boolean | null;
                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
             } | null;
         };
         firstComment?: {
@@ -4548,6 +4569,12 @@ export type PostUpdateResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -5344,6 +5371,12 @@ export type PostDeleteResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -6139,6 +6172,12 @@ export type PostGetListResponse = {
                 locale?: string | null;
                 skipSaveToProfile?: boolean | null;
                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
             } | null;
         };
         error?: string | null;
@@ -7007,6 +7046,12 @@ export type PostCreateData = {
                 locale?: string | null;
                 skipSaveToProfile?: boolean | null;
                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
             } | null;
         };
         firstComment?: {
@@ -7514,6 +7559,12 @@ export type PostCreateResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -8310,6 +8361,12 @@ export type PostRetryResponse = {
             locale?: string | null;
             skipSaveToProfile?: boolean | null;
             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+            link?: string | null;
+            linkStickerText?: string | null;
+            linkStickerPlacement?: {
+                centerX: number;
+                centerY: number;
+            } | null;
         } | null;
     };
     error?: string | null;
@@ -9213,6 +9270,12 @@ export type AnalyticsGetPostAnalyticsResponse = {
                 locale?: string | null;
                 skipSaveToProfile?: boolean | null;
                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
             } | null;
         };
         error?: string | null;
@@ -10104,6 +10167,12 @@ export type AnalyticsGetPostAnalyticsRawResponse = {
                 locale?: string | null;
                 skipSaveToProfile?: boolean | null;
                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
             } | null;
         };
         error?: string | null;
@@ -22366,6 +22435,48 @@ export type MiscInstagramBusinessDiscoveryResponse = {
     } | null;
 };
 
+export type MiscInstagramGetTaggedMediaData = {
+    cursor?: string | null;
+    /**
+     * Page size, up to 100. Default 25.
+     */
+    limit?: number;
+    teamId: string;
+};
+
+export type MiscInstagramGetTaggedMediaResponse = {
+    items: Array<{
+        /**
+         * Instagram Media ID
+         */
+        id: string;
+        /**
+         * Username of the account that posted the media
+         */
+        username?: string | null;
+        caption?: string | null;
+        /**
+         * IMAGE, VIDEO or CAROUSEL_ALBUM
+         */
+        mediaType?: string | null;
+        /**
+         * Omitted by Instagram for some videos (licensed audio, downloads off)
+         */
+        mediaUrl?: string | null;
+        permalink?: string | null;
+        timestamp?: string | null;
+        /**
+         * Omitted when the owner hides like counts
+         */
+        likeCount?: number | null;
+        commentsCount?: number | null;
+    }>;
+    /**
+     * Pass back as `cursor` for the next page; null on the last page
+     */
+    nextCursor: string | null;
+};
+
 export type MiscInstagramSearchLocationsData = {
     limit?: number;
     /**
@@ -22501,6 +22612,31 @@ export type MiscFacebookSearchPagesResponse = {
             zip?: string | null;
         } | null;
     }>;
+};
+
+export type MiscFacebookGetTaggedPostsData = {
+    cursor?: string | null;
+    /**
+     * Page size, up to 100. Default 25.
+     */
+    limit?: number;
+    teamId: string;
+};
+
+export type MiscFacebookGetTaggedPostsResponse = {
+    items: Array<{
+        /**
+         * Facebook post ID
+         */
+        id: string;
+        message?: string | null;
+        createdTime?: string | null;
+        permalinkUrl?: string | null;
+    }>;
+    /**
+     * Pass back as `cursor` for the next page; null on the last page
+     */
+    nextCursor: string | null;
 };
 
 export type MiscFacebookGetTextFormatPresetsResponse = {
@@ -23044,6 +23180,33 @@ export type MiscThreadsGetTrendingTopicsResponse = {
          * Not available for Japan.
          */
         description?: string | null;
+    }>;
+};
+
+export type MiscThreadsGetTrendPostsData = {
+    /**
+     * Top or most recent posts of the trend.
+     */
+    postType?: 'TOP' | 'RECENT';
+    teamId: string;
+    /**
+     * Trend ID from GET /threads/trending.
+     */
+    trendId: string;
+};
+
+export type MiscThreadsGetTrendPostsResponse = {
+    items: Array<{
+        id: string;
+        username?: string | null;
+        text?: string | null;
+        mediaType?: string | null;
+        mediaUrl?: string | null;
+        permalink?: string | null;
+        /**
+         * ISO 8601 time the post was published.
+         */
+        publishedAt?: string | null;
     }>;
 };
 
@@ -24111,6 +24274,7 @@ export type $OpenApiTs = {
                     showVerboseErrors: boolean;
                     disconnectCheckEnabled: boolean;
                     deleteAccountAfter: number;
+                    requireMfa: boolean;
                     createdAt: string | null;
                     updatedAt: string | null;
                     deletedAt?: string | null;
@@ -25120,6 +25284,7 @@ export type $OpenApiTs = {
                         showVerboseErrors: boolean;
                         disconnectCheckEnabled: boolean;
                         deleteAccountAfter: number;
+                        requireMfa: boolean;
                         createdAt: string | null;
                         updatedAt: string | null;
                         deletedAt?: string | null;
@@ -25654,6 +25819,7 @@ export type $OpenApiTs = {
                             showVerboseErrors: boolean;
                             disconnectCheckEnabled: boolean;
                             deleteAccountAfter: number;
+                            requireMfa: boolean;
                             createdAt: string | null;
                             updatedAt: string | null;
                             deletedAt?: string | null;
@@ -30227,6 +30393,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -31218,6 +31390,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -32207,6 +32385,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -33121,6 +33305,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -34013,6 +34203,12 @@ export type $OpenApiTs = {
                                 locale?: string | null;
                                 skipSaveToProfile?: boolean | null;
                                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                                link?: string | null;
+                                linkStickerText?: string | null;
+                                linkStickerPlacement?: {
+                                    centerX: number;
+                                    centerY: number;
+                                } | null;
                             } | null;
                         };
                         error?: string | null;
@@ -34990,6 +35186,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -35906,6 +36108,12 @@ export type $OpenApiTs = {
                             locale?: string | null;
                             skipSaveToProfile?: boolean | null;
                             storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                            link?: string | null;
+                            linkStickerText?: string | null;
+                            linkStickerPlacement?: {
+                                centerX: number;
+                                centerY: number;
+                            } | null;
                         } | null;
                     };
                     error?: string | null;
@@ -37235,6 +37443,12 @@ export type $OpenApiTs = {
                                 locale?: string | null;
                                 skipSaveToProfile?: boolean | null;
                                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                                link?: string | null;
+                                linkStickerText?: string | null;
+                                linkStickerPlacement?: {
+                                    centerX: number;
+                                    centerY: number;
+                                } | null;
                             } | null;
                         };
                         error?: string | null;
@@ -38341,6 +38555,12 @@ export type $OpenApiTs = {
                                 locale?: string | null;
                                 skipSaveToProfile?: boolean | null;
                                 storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                                link?: string | null;
+                                linkStickerText?: string | null;
+                                linkStickerPlacement?: {
+                                    centerX: number;
+                                    centerY: number;
+                                } | null;
                             } | null;
                         };
                         error?: string | null;
@@ -59872,6 +60092,152 @@ export type $OpenApiTs = {
             };
         };
     };
+    '/api/v1/misc/instagram/tagged-media': {
+        get: {
+            req: MiscInstagramGetTaggedMediaData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    items: Array<{
+                        /**
+                         * Instagram Media ID
+                         */
+                        id: string;
+                        /**
+                         * Username of the account that posted the media
+                         */
+                        username?: string | null;
+                        caption?: string | null;
+                        /**
+                         * IMAGE, VIDEO or CAROUSEL_ALBUM
+                         */
+                        mediaType?: string | null;
+                        /**
+                         * Omitted by Instagram for some videos (licensed audio, downloads off)
+                         */
+                        mediaUrl?: string | null;
+                        permalink?: string | null;
+                        timestamp?: string | null;
+                        /**
+                         * Omitted when the owner hides like counts
+                         */
+                        likeCount?: number | null;
+                        commentsCount?: number | null;
+                    }>;
+                    /**
+                     * Pass back as `cursor` for the next page; null on the last page
+                     */
+                    nextCursor: string | null;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
     '/api/v1/misc/instagram/locations': {
         get: {
             req: MiscInstagramSearchLocationsData;
@@ -60410,6 +60776,135 @@ export type $OpenApiTs = {
                             zip?: string | null;
                         } | null;
                     }>;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
+    '/api/v1/misc/facebook/tagged-posts': {
+        get: {
+            req: MiscFacebookGetTaggedPostsData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    items: Array<{
+                        /**
+                         * Facebook post ID
+                         */
+                        id: string;
+                        message?: string | null;
+                        createdTime?: string | null;
+                        permalinkUrl?: string | null;
+                    }>;
+                    /**
+                     * Pass back as `cursor` for the next page; null on the last page
+                     */
+                    nextCursor: string | null;
                 };
                 /**
                  * 400
@@ -63283,6 +63778,134 @@ export type $OpenApiTs = {
                          * Not available for Japan.
                          */
                         description?: string | null;
+                    }>;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
+    '/api/v1/misc/threads/trending/posts': {
+        get: {
+            req: MiscThreadsGetTrendPostsData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    items: Array<{
+                        id: string;
+                        username?: string | null;
+                        text?: string | null;
+                        mediaType?: string | null;
+                        mediaUrl?: string | null;
+                        permalink?: string | null;
+                        /**
+                         * ISO 8601 time the post was published.
+                         */
+                        publishedAt?: string | null;
                     }>;
                 };
                 /**

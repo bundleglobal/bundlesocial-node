@@ -1,3 +1,10 @@
+# [2.74.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.73.0...v2.74.0) (2026-12-02)
+
+
+### Features
+
+* add "List media the Instagram account is tagged in" and 16 more API changes ([#174](https://github.com/bundleglobal/bundlesocial-node/issues/174)) ([4f89d86](https://github.com/bundleglobal/bundlesocial-node/commit/4f89d86282090a5655034b942261bec7fdefb1ba))
+
 # [2.73.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.72.0...v2.73.0) (2026-11-26)
 
 

@@ -13935,6 +13935,10 @@ export type AutomationGetFlowsResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -14093,6 +14097,10 @@ export type AutomationGetFlowsResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -14258,6 +14266,10 @@ export type AutomationCreateFlowData = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -14426,6 +14438,10 @@ export type AutomationCreateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -14584,6 +14600,10 @@ export type AutomationCreateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -14767,6 +14787,10 @@ export type AutomationCopyFlowsResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -14925,6 +14949,10 @@ export type AutomationCopyFlowsResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -15106,6 +15134,10 @@ export type AutomationGetFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -15264,6 +15296,10 @@ export type AutomationGetFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -15427,6 +15463,10 @@ export type AutomationUpdateFlowData = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -15595,6 +15635,10 @@ export type AutomationUpdateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -15753,6 +15797,10 @@ export type AutomationUpdateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -15928,6 +15976,10 @@ export type AutomationDeleteFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16086,6 +16138,10 @@ export type AutomationDeleteFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16247,6 +16303,10 @@ export type AutomationPublishFlowData = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16415,6 +16475,10 @@ export type AutomationPublishFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16573,6 +16637,10 @@ export type AutomationPublishFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16748,6 +16816,10 @@ export type AutomationPauseFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -16906,6 +16978,10 @@ export type AutomationPauseFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -17081,6 +17157,10 @@ export type AutomationActivateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -17239,6 +17319,10 @@ export type AutomationActivateFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -17414,6 +17498,10 @@ export type AutomationArchiveFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -17572,6 +17660,10 @@ export type AutomationArchiveFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -17805,6 +17897,10 @@ export type AutomationGetFlowExecutionsResponse = {
                         platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                         socialAccountId: string;
                         postId?: string | null;
+                        /**
+                         * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                         */
+                        platformPostId?: string | null;
                     };
                     steps: Array<({
     id?: string;
@@ -17963,6 +18059,10 @@ export type AutomationGetFlowExecutionsResponse = {
                         platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                         socialAccountId: string;
                         postId?: string | null;
+                        /**
+                         * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                         */
+                        platformPostId?: string | null;
                     };
                     steps: Array<({
     id?: string;
@@ -18122,6 +18222,10 @@ export type AutomationGetFlowExecutionsResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -18676,6 +18780,10 @@ export type AutomationGetExecutionResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -18834,6 +18942,10 @@ export type AutomationGetExecutionResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -18993,6 +19105,10 @@ export type AutomationGetExecutionResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -19563,6 +19679,10 @@ export type AutomationTestFlowResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -19721,6 +19841,10 @@ export type AutomationTestFlowResponse = {
                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                     socialAccountId: string;
                     postId?: string | null;
+                    /**
+                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                     */
+                    platformPostId?: string | null;
                 };
                 steps: Array<({
     id?: string;
@@ -19880,6 +20004,10 @@ export type AutomationTestFlowResponse = {
                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                 socialAccountId: string;
                 postId?: string | null;
+                /**
+                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                 */
+                platformPostId?: string | null;
             };
             steps: Array<({
     id?: string;
@@ -44939,6 +45067,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -45097,6 +45229,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -45381,6 +45517,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -45539,6 +45679,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -45824,6 +45968,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -45982,6 +46130,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -46272,6 +46424,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -46430,6 +46586,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -46712,6 +46872,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -46870,6 +47034,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -47152,6 +47320,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -47310,6 +47482,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -47594,6 +47770,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -47752,6 +47932,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -48036,6 +48220,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -48194,6 +48382,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -48478,6 +48670,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -48636,6 +48832,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -48920,6 +49120,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -49078,6 +49282,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -49406,6 +49614,10 @@ export type $OpenApiTs = {
                                         platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                         socialAccountId: string;
                                         postId?: string | null;
+                                        /**
+                                         * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                         */
+                                        platformPostId?: string | null;
                                     };
                                     steps: Array<({
     id?: string;
@@ -49564,6 +49776,10 @@ export type $OpenApiTs = {
                                         platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                         socialAccountId: string;
                                         postId?: string | null;
+                                        /**
+                                         * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                         */
+                                        platformPostId?: string | null;
                                     };
                                     steps: Array<({
     id?: string;
@@ -49723,6 +49939,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -50386,6 +50606,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -50544,6 +50768,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -50703,6 +50931,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;
@@ -51363,6 +51595,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -51521,6 +51757,10 @@ export type $OpenApiTs = {
                                     platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                     socialAccountId: string;
                                     postId?: string | null;
+                                    /**
+                                     * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                     */
+                                    platformPostId?: string | null;
                                 };
                                 steps: Array<({
     id?: string;
@@ -51680,6 +51920,10 @@ export type $OpenApiTs = {
                                 platform: 'INSTAGRAM' | 'FACEBOOK' | 'TIKTOK';
                                 socialAccountId: string;
                                 postId?: string | null;
+                                /**
+                                 * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
+                                 */
+                                platformPostId?: string | null;
                             };
                             steps: Array<({
     id?: string;

@@ -57161,6 +57161,16 @@ paths:
                                     postId:
                                       type: string
                                       nullable: true
+                                    platformPostId:
+                                      type: string
+                                      nullable: true
+                                      description: >-
+                                        The platform's own ID of the post to
+                                        cover, for posts published outside
+                                        bundle.social: Instagram media ID,
+                                        TikTok video ID, or Facebook post ID as
+                                        `{pageId}_{postId}`. Comment triggers
+                                        only. Pass this or `postId`, not both.
                                   required:
                                     - type
                                     - platform
@@ -57853,6 +57863,16 @@ paths:
                                     postId:
                                       type: string
                                       nullable: true
+                                    platformPostId:
+                                      type: string
+                                      nullable: true
+                                      description: >-
+                                        The platform's own ID of the post to
+                                        cover, for posts published outside
+                                        bundle.social: Instagram media ID,
+                                        TikTok video ID, or Facebook post ID as
+                                        `{pageId}_{postId}`. Comment triggers
+                                        only. Pass this or `postId`, not both.
                                   required:
                                     - type
                                     - platform
@@ -58788,6 +58808,15 @@ paths:
                         postId:
                           type: string
                           nullable: true
+                        platformPostId:
+                          type: string
+                          nullable: true
+                          description: >-
+                            The platform's own ID of the post to cover, for
+                            posts published outside bundle.social: Instagram
+                            media ID, TikTok video ID, or Facebook post ID as
+                            `{pageId}_{postId}`. Comment triggers only. Pass
+                            this or `postId`, not both.
                       required:
                         - type
                         - platform
@@ -59514,6 +59543,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -60206,6 +60245,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -61200,6 +61249,16 @@ paths:
                                     postId:
                                       type: string
                                       nullable: true
+                                    platformPostId:
+                                      type: string
+                                      nullable: true
+                                      description: >-
+                                        The platform's own ID of the post to
+                                        cover, for posts published outside
+                                        bundle.social: Instagram media ID,
+                                        TikTok video ID, or Facebook post ID as
+                                        `{pageId}_{postId}`. Comment triggers
+                                        only. Pass this or `postId`, not both.
                                   required:
                                     - type
                                     - platform
@@ -61892,6 +61951,16 @@ paths:
                                     postId:
                                       type: string
                                       nullable: true
+                                    platformPostId:
+                                      type: string
+                                      nullable: true
+                                      description: >-
+                                        The platform's own ID of the post to
+                                        cover, for posts published outside
+                                        bundle.social: Instagram media ID,
+                                        TikTok video ID, or Facebook post ID as
+                                        `{pageId}_{postId}`. Comment triggers
+                                        only. Pass this or `postId`, not both.
                                   required:
                                     - type
                                     - platform
@@ -62880,6 +62949,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -63572,6 +63651,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -64505,6 +64594,15 @@ paths:
                         postId:
                           type: string
                           nullable: true
+                        platformPostId:
+                          type: string
+                          nullable: true
+                          description: >-
+                            The platform's own ID of the post to cover, for
+                            posts published outside bundle.social: Instagram
+                            media ID, TikTok video ID, or Facebook post ID as
+                            `{pageId}_{postId}`. Comment triggers only. Pass
+                            this or `postId`, not both.
                       required:
                         - type
                         - platform
@@ -65227,6 +65325,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -65919,6 +66027,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -66895,6 +67013,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -67587,6 +67715,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -68510,6 +68648,15 @@ paths:
                         postId:
                           type: string
                           nullable: true
+                        platformPostId:
+                          type: string
+                          nullable: true
+                          description: >-
+                            The platform's own ID of the post to cover, for
+                            posts published outside bundle.social: Instagram
+                            media ID, TikTok video ID, or Facebook post ID as
+                            `{pageId}_{postId}`. Comment triggers only. Pass
+                            this or `postId`, not both.
                       required:
                         - type
                         - platform
@@ -69232,6 +69379,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -69924,6 +70081,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -70901,6 +71068,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -71593,6 +71770,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -72568,6 +72755,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -73260,6 +73457,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -74237,6 +74444,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -74929,6 +75146,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -76116,6 +76343,16 @@ paths:
                                         postId:
                                           type: string
                                           nullable: true
+                                        platformPostId:
+                                          type: string
+                                          nullable: true
+                                          description: >-
+                                            The platform's own ID of the post to
+                                            cover, for posts published outside
+                                            bundle.social: Instagram media ID,
+                                            TikTok video ID, or Facebook post ID as
+                                            `{pageId}_{postId}`. Comment triggers
+                                            only. Pass this or `postId`, not both.
                                       required:
                                         - type
                                         - platform
@@ -76808,6 +77045,16 @@ paths:
                                         postId:
                                           type: string
                                           nullable: true
+                                        platformPostId:
+                                          type: string
+                                          nullable: true
+                                          description: >-
+                                            The platform's own ID of the post to
+                                            cover, for posts published outside
+                                            bundle.social: Instagram media ID,
+                                            TikTok video ID, or Facebook post ID as
+                                            `{pageId}_{postId}`. Comment triggers
+                                            only. Pass this or `postId`, not both.
                                       required:
                                         - type
                                         - platform
@@ -77508,6 +77755,16 @@ paths:
                                     postId:
                                       type: string
                                       nullable: true
+                                    platformPostId:
+                                      type: string
+                                      nullable: true
+                                      description: >-
+                                        The platform's own ID of the post to
+                                        cover, for posts published outside
+                                        bundle.social: Instagram media ID,
+                                        TikTok video ID, or Facebook post ID as
+                                        `{pageId}_{postId}`. Comment triggers
+                                        only. Pass this or `postId`, not both.
                                   required:
                                     - type
                                     - platform
@@ -79843,6 +80100,16 @@ paths:
                                   postId:
                                     type: string
                                     nullable: true
+                                  platformPostId:
+                                    type: string
+                                    nullable: true
+                                    description: >-
+                                      The platform's own ID of the post to
+                                      cover, for posts published outside
+                                      bundle.social: Instagram media ID, TikTok
+                                      video ID, or Facebook post ID as
+                                      `{pageId}_{postId}`. Comment triggers
+                                      only. Pass this or `postId`, not both.
                                 required:
                                   - type
                                   - platform
@@ -80535,6 +80802,16 @@ paths:
                                   postId:
                                     type: string
                                     nullable: true
+                                  platformPostId:
+                                    type: string
+                                    nullable: true
+                                    description: >-
+                                      The platform's own ID of the post to
+                                      cover, for posts published outside
+                                      bundle.social: Instagram media ID, TikTok
+                                      video ID, or Facebook post ID as
+                                      `{pageId}_{postId}`. Comment triggers
+                                      only. Pass this or `postId`, not both.
                                 required:
                                   - type
                                   - platform
@@ -81235,6 +81512,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform
@@ -83620,6 +83907,16 @@ paths:
                                   postId:
                                     type: string
                                     nullable: true
+                                  platformPostId:
+                                    type: string
+                                    nullable: true
+                                    description: >-
+                                      The platform's own ID of the post to
+                                      cover, for posts published outside
+                                      bundle.social: Instagram media ID, TikTok
+                                      video ID, or Facebook post ID as
+                                      `{pageId}_{postId}`. Comment triggers
+                                      only. Pass this or `postId`, not both.
                                 required:
                                   - type
                                   - platform
@@ -84312,6 +84609,16 @@ paths:
                                   postId:
                                     type: string
                                     nullable: true
+                                  platformPostId:
+                                    type: string
+                                    nullable: true
+                                    description: >-
+                                      The platform's own ID of the post to
+                                      cover, for posts published outside
+                                      bundle.social: Instagram media ID, TikTok
+                                      video ID, or Facebook post ID as
+                                      `{pageId}_{postId}`. Comment triggers
+                                      only. Pass this or `postId`, not both.
                                 required:
                                   - type
                                   - platform
@@ -85012,6 +85319,16 @@ paths:
                               postId:
                                 type: string
                                 nullable: true
+                              platformPostId:
+                                type: string
+                                nullable: true
+                                description: >-
+                                  The platform's own ID of the post to cover,
+                                  for posts published outside bundle.social:
+                                  Instagram media ID, TikTok video ID, or
+                                  Facebook post ID as `{pageId}_{postId}`.
+                                  Comment triggers only. Pass this or `postId`,
+                                  not both.
                             required:
                               - type
                               - platform

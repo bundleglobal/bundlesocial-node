@@ -1,3 +1,10 @@
+# [2.75.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.74.0...v2.75.0) (2026-12-04)
+
+
+### Features
+
+* platformPostId on comment automation triggers ([#175](https://github.com/bundleglobal/bundlesocial-node/issues/175)) ([dab5f00](https://github.com/bundleglobal/bundlesocial-node/commit/dab5f00d97f8d6f90a0dd2b7bdab73f5ab1992cc))
+
 # [2.74.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.73.0...v2.74.0) (2026-12-02)
 
 

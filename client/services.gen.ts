@@ -5975,6 +5975,7 @@ export class MiscService {
      * @param data.teamId
      * @param data.genre Genre filter for commercial music results.
      * @param data.dateRange Timeframe for popular tracks ranking.
+     * @param data.countryCode Country to rank tracks in.
      * @returns unknown List of trending tracks.
      * @throws ApiError
      */
@@ -5985,7 +5986,8 @@ export class MiscService {
             query: {
                 teamId: data.teamId,
                 genre: data.genre,
-                dateRange: data.dateRange
+                dateRange: data.dateRange,
+                countryCode: data.countryCode
             },
             errors: {
                 400: '400',

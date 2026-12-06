@@ -118072,6 +118072,29 @@ paths:
               - 1DAY
               - 7DAY
               - 30DAY
+              - 90DAY
+        - name: countryCode
+          in: query
+          description: Country to rank tracks in.
+          schema:
+            default: US
+            type: string
+            enum:
+              - US
+              - GB
+              - CA
+              - AU
+              - DE
+              - FR
+              - IT
+              - ES
+              - NL
+              - PL
+              - SE
+              - BR
+              - MX
+              - JP
+              - KR
       operationId: misc.tiktok.getCommercialMusicTrendingList
       responses:
         '200':
@@ -118084,6 +118107,10 @@ paths:
                 items:
                   type: object
                   properties:
+                    commercial_music_id:
+                      type: string
+                      nullable: true
+                      description: The ID of the track.
                     commercial_music_name:
                       type: string
                       nullable: true
@@ -118094,27 +118121,28 @@ paths:
                       description: Track duration in seconds.
                     thumbnail_url:
                       type: string
-                      format: uri
+                      nullable: true
                       description: Thumbnail image URL for the track.
                     artist:
                       type: string
+                      nullable: true
                       description: Artist name.
                     preview_url:
                       type: string
-                      format: uri
                       nullable: true
-                      description: Track preview URL (valid for six hours).
+                      description: Track preview URL.
                     genres:
-                      default: []
+                      description: List of genres associated with the track.
                       type: array
                       items:
                         type: string
-                      description: List of genres associated with the track.
+                      nullable: true
                     rank_position:
                       type: string
-                      description: Current rank position in the selected region.
+                      nullable: true
+                      description: Current rank position in the selected country.
                     trending_history:
-                      default: []
+                      description: Historical ranking data (up to 30 days).
                       type: array
                       items:
                         type: object
@@ -118130,15 +118158,14 @@ paths:
                               not ranked.
                         required:
                           - date
-                      description: Historical ranking data (up to 30 days).
+                      nullable: true
                     full_duration_song_clip:
                       type: object
                       properties:
                         preview_url:
                           type: string
-                          format: uri
                           nullable: true
-                          description: Track preview URL (valid for six hours).
+                          description: Track preview URL.
                         duration:
                           type: integer
                           nullable: true
@@ -118156,9 +118183,8 @@ paths:
                       properties:
                         preview_url:
                           type: string
-                          format: uri
                           nullable: true
-                          description: Track preview URL (valid for six hours).
+                          description: Track preview URL.
                         duration:
                           type: integer
                           nullable: true
@@ -118171,10 +118197,6 @@ paths:
                       required:
                         - song_clip_id
                       nullable: true
-                  required:
-                    - thumbnail_url
-                    - artist
-                    - rank_position
                 description: List of trending tracks.
         '400':
           description: '400'

@@ -23557,9 +23557,13 @@ export type MiscTiktokSearchLocationsResponse = {
 
 export type MiscTiktokGetCommercialMusicTrendingListData = {
     /**
+     * Country to rank tracks in.
+     */
+    countryCode?: 'US' | 'GB' | 'CA' | 'AU' | 'DE' | 'FR' | 'IT' | 'ES' | 'NL' | 'PL' | 'SE' | 'BR' | 'MX' | 'JP' | 'KR';
+    /**
      * Timeframe for popular tracks ranking.
      */
-    dateRange?: '1DAY' | '7DAY' | '30DAY';
+    dateRange?: '1DAY' | '7DAY' | '30DAY' | '90DAY';
     /**
      * Genre filter for commercial music results.
      */
@@ -23568,6 +23572,10 @@ export type MiscTiktokGetCommercialMusicTrendingListData = {
 };
 
 export type MiscTiktokGetCommercialMusicTrendingListResponse = Array<{
+    /**
+     * The ID of the track.
+     */
+    commercial_music_id?: string | null;
     /**
      * The name of the commercial music track.
      */
@@ -23579,23 +23587,23 @@ export type MiscTiktokGetCommercialMusicTrendingListResponse = Array<{
     /**
      * Thumbnail image URL for the track.
      */
-    thumbnail_url: string;
+    thumbnail_url?: string | null;
     /**
      * Artist name.
      */
-    artist: string;
+    artist?: string | null;
     /**
-     * Track preview URL (valid for six hours).
+     * Track preview URL.
      */
     preview_url?: string | null;
     /**
      * List of genres associated with the track.
      */
-    genres?: Array<(string)>;
+    genres?: Array<(string)> | null;
     /**
-     * Current rank position in the selected region.
+     * Current rank position in the selected country.
      */
-    rank_position: string;
+    rank_position?: string | null;
     /**
      * Historical ranking data (up to 30 days).
      */
@@ -23608,10 +23616,10 @@ export type MiscTiktokGetCommercialMusicTrendingListResponse = Array<{
          * Rank position on a specific date. Can be null if not ranked.
          */
         rank_position_daily?: string | null;
-    }>;
+    }> | null;
     full_duration_song_clip?: {
         /**
-         * Track preview URL (valid for six hours).
+         * Track preview URL.
          */
         preview_url?: string | null;
         /**
@@ -23625,7 +23633,7 @@ export type MiscTiktokGetCommercialMusicTrendingListResponse = Array<{
     } | null;
     trending_song_clip?: {
         /**
-         * Track preview URL (valid for six hours).
+         * Track preview URL.
          */
         preview_url?: string | null;
         /**
@@ -65682,6 +65690,10 @@ export type $OpenApiTs = {
                  */
                 200: Array<{
                     /**
+                     * The ID of the track.
+                     */
+                    commercial_music_id?: string | null;
+                    /**
                      * The name of the commercial music track.
                      */
                     commercial_music_name?: string | null;
@@ -65692,23 +65704,23 @@ export type $OpenApiTs = {
                     /**
                      * Thumbnail image URL for the track.
                      */
-                    thumbnail_url: string;
+                    thumbnail_url?: string | null;
                     /**
                      * Artist name.
                      */
-                    artist: string;
+                    artist?: string | null;
                     /**
-                     * Track preview URL (valid for six hours).
+                     * Track preview URL.
                      */
                     preview_url?: string | null;
                     /**
                      * List of genres associated with the track.
                      */
-                    genres?: Array<(string)>;
+                    genres?: Array<(string)> | null;
                     /**
-                     * Current rank position in the selected region.
+                     * Current rank position in the selected country.
                      */
-                    rank_position: string;
+                    rank_position?: string | null;
                     /**
                      * Historical ranking data (up to 30 days).
                      */
@@ -65721,10 +65733,10 @@ export type $OpenApiTs = {
                          * Rank position on a specific date. Can be null if not ranked.
                          */
                         rank_position_daily?: string | null;
-                    }>;
+                    }> | null;
                     full_duration_song_clip?: {
                         /**
-                         * Track preview URL (valid for six hours).
+                         * Track preview URL.
                          */
                         preview_url?: string | null;
                         /**
@@ -65738,7 +65750,7 @@ export type $OpenApiTs = {
                     } | null;
                     trending_song_clip?: {
                         /**
-                         * Track preview URL (valid for six hours).
+                         * Track preview URL.
                          */
                         preview_url?: string | null;
                         /**

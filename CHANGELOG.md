@@ -1,3 +1,10 @@
+# [2.76.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.75.0...v2.76.0) (2026-12-06)
+
+
+### Features
+
+* TikTok trending music 90DAY and countryCode, nullable track fields ([#176](https://github.com/bundleglobal/bundlesocial-node/issues/176)) ([dca615d](https://github.com/bundleglobal/bundlesocial-node/commit/dca615d45e4dc30f1001942f4fdb193e84cdb9aa))
+
 # [2.75.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.74.0...v2.75.0) (2026-12-04)
 
 

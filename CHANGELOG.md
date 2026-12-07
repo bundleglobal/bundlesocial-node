@@ -1,3 +1,10 @@
+# [2.77.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.76.0...v2.77.0) (2026-12-07)
+
+
+### Features
+
+* Instagram collaboration invites ([#177](https://github.com/bundleglobal/bundlesocial-node/issues/177)) ([93760f5](https://github.com/bundleglobal/bundlesocial-node/commit/93760f5b822ac48b4d81b4c6d1f132a70eb6e68d))
+
 # [2.76.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.75.0...v2.76.0) (2026-12-06)
 
 

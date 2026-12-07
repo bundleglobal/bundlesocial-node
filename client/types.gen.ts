@@ -22605,6 +22605,58 @@ export type MiscInstagramGetTaggedMediaResponse = {
     nextCursor: string | null;
 };
 
+export type MiscInstagramGetCollabInvitesData = {
+    cursor?: string | null;
+    /**
+     * Page size, up to 100. Default 25.
+     */
+    limit?: number;
+    teamId: string;
+};
+
+export type MiscInstagramGetCollabInvitesResponse = {
+    items: Array<{
+        /**
+         * Instagram Media ID to pass to the accept/decline endpoint
+         */
+        mediaId: string;
+        /**
+         * Username of the account that sent the invite
+         */
+        ownerUsername?: string | null;
+        caption?: string | null;
+        /**
+         * Omitted by Instagram for some videos (licensed audio, downloads off)
+         */
+        mediaUrl?: string | null;
+    }>;
+    /**
+     * Pass back as `cursor` for the next page; null on the last page
+     */
+    nextCursor: string | null;
+};
+
+export type MiscInstagramRespondToCollabInviteData = {
+    /**
+     * Body
+     */
+    requestBody?: {
+        teamId: string;
+        /**
+         * `mediaId` from the invites list
+         */
+        mediaId: string;
+        /**
+         * true accepts the invite, false declines it
+         */
+        accept: boolean;
+    };
+};
+
+export type MiscInstagramRespondToCollabInviteResponse = {
+    success: boolean;
+};
+
 export type MiscInstagramSearchLocationsData = {
     limit?: number;
     /**
@@ -60382,6 +60434,256 @@ export type $OpenApiTs = {
                      * Pass back as `cursor` for the next page; null on the last page
                      */
                     nextCursor: string | null;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
+    '/api/v1/misc/instagram/collab-invites': {
+        get: {
+            req: MiscInstagramGetCollabInvitesData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    items: Array<{
+                        /**
+                         * Instagram Media ID to pass to the accept/decline endpoint
+                         */
+                        mediaId: string;
+                        /**
+                         * Username of the account that sent the invite
+                         */
+                        ownerUsername?: string | null;
+                        caption?: string | null;
+                        /**
+                         * Omitted by Instagram for some videos (licensed audio, downloads off)
+                         */
+                        mediaUrl?: string | null;
+                    }>;
+                    /**
+                     * Pass back as `cursor` for the next page; null on the last page
+                     */
+                    nextCursor: string | null;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+        post: {
+            req: MiscInstagramRespondToCollabInviteData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    success: boolean;
                 };
                 /**
                  * 400

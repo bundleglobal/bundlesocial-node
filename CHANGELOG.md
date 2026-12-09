@@ -1,3 +1,10 @@
+# [2.78.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.77.0...v2.78.0) (2026-12-09)
+
+
+### Features
+
+* TikTok Shop shoppable videos, Snapchat post delete, LinkedIn alt text ([#178](https://github.com/bundleglobal/bundlesocial-node/issues/178)) ([2ca7f07](https://github.com/bundleglobal/bundlesocial-node/commit/2ca7f07c4414020b14f0acbe08326104811af855))
+
 # [2.77.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.76.0...v2.77.0) (2026-12-07)
 
 

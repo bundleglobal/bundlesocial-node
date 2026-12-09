@@ -6031,7 +6031,7 @@ export class MiscService {
     
     /**
      * Link a TikTok Shop creator to the team's TikTok account
-     * Returns a TikTok Shop authorization URL. Open it for the user: they sign in with the same TikTok account the team has connected and approve access. TikTok then returns them to `redirectUrl` with `success=tiktok-shop-callback`, or with `error=tiktok-shop-callback`, `error=tiktok-shop-different-account` (a different TikTok account signed in) or `error=tiktok-shop-not-enough-permissions` (the user unticked a permission). The link is valid for 30 minutes. Needs a connected TikTok account. TikTok Shop serves US and Southeast Asia creators; it is not available in the UK or the EU.
+     * Coming soon: TikTok Shop is not enabled yet while TikTok reviews our app, so this endpoint answers 503 for now. Returns a TikTok Shop authorization URL. Open it for the user: they sign in with the same TikTok account the team has connected and approve access. TikTok then returns them to `redirectUrl` with `success=tiktok-shop-callback`, or with `error=tiktok-shop-callback`, `error=tiktok-shop-different-account` (a different TikTok account signed in) or `error=tiktok-shop-not-enough-permissions` (the user unticked a permission). The link is valid for 30 minutes. Needs a connected TikTok account. TikTok Shop serves US and Southeast Asia creators; it is not available in the UK or the EU.
      * @param data The data for the request.
      * @param data.requestBody Body
      * @returns unknown 200
@@ -6059,7 +6059,7 @@ export class MiscService {
     
     /**
      * Get the TikTok Shop link of the team's TikTok account
-     * `connected: false` when no TikTok Shop creator is linked or its authorization expired; link it again with POST /misc/tiktok/shop/connect.
+     * Coming soon: TikTok Shop is not enabled yet while TikTok reviews our app, so this endpoint answers 503 for now. `connected: false` when no TikTok Shop creator is linked or its authorization expired; link it again with POST /misc/tiktok/shop/connect.
      * @param data The data for the request.
      * @param data.teamId
      * @returns unknown 200
@@ -6088,7 +6088,7 @@ export class MiscService {
     
     /**
      * Unlink the TikTok Shop creator from the team's TikTok account
-     * Scheduled posts with data.TIKTOK.shopProduct fail to publish until TikTok Shop is linked again. The TikTok account stays connected.
+     * Coming soon: TikTok Shop is not enabled yet while TikTok reviews our app, so this endpoint answers 503 for now. Scheduled posts with data.TIKTOK.shopProduct fail to publish until TikTok Shop is linked again. The TikTok account stays connected.
      * @param data The data for the request.
      * @param data.requestBody Body
      * @returns unknown 200
@@ -6116,7 +6116,7 @@ export class MiscService {
     
     /**
      * List TikTok Shop products the creator can promote
-     * Lists the products the TikTok Shop creator linked to the team's TikTok account can promote, up to 20 per page: the products of the seller's own shop for a seller's official or marketing account, otherwise the creator's showcase. Only products that can be linked right now are listed (in stock, approved, visible), so a page can be empty while `nextCursor` is set; pass `nextCursor` as `cursor` for the next page. `total` is never set. Pass a product `id` as data.TIKTOK.shopProduct.id to publish a shoppable video. Fails with 400 and `type: TIKTOK_SHOP_RECONNECT_REQUIRED` when no TikTok Shop creator is linked or its authorization expired: link TikTok Shop again with POST /misc/tiktok/shop/connect.
+     * Coming soon: TikTok Shop is not enabled yet while TikTok reviews our app, so this endpoint answers 503 for now. Lists the products the TikTok Shop creator linked to the team's TikTok account can promote, up to 20 per page: the products of the seller's own shop for a seller's official or marketing account, otherwise the creator's showcase. Only products that can be linked right now are listed (in stock, approved, visible), so a page can be empty while `nextCursor` is set; pass `nextCursor` as `cursor` for the next page. `total` is never set. Pass a product `id` as data.TIKTOK.shopProduct.id to publish a shoppable video. Fails with 400 and `type: TIKTOK_SHOP_RECONNECT_REQUIRED` when no TikTok Shop creator is linked or its authorization expired: link TikTok Shop again with POST /misc/tiktok/shop/connect.
      * @param data The data for the request.
      * @param data.teamId
      * @param data.cursor `nextCursor` from the previous page.

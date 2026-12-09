@@ -1,3 +1,10 @@
+## [2.78.1](https://github.com/bundleglobal/bundlesocial-node/compare/v2.78.0...v2.78.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* mark TikTok Shop endpoints as coming soon ([#179](https://github.com/bundleglobal/bundlesocial-node/issues/179)) ([e843d4c](https://github.com/bundleglobal/bundlesocial-node/commit/e843d4c176caa4bf882a2a5c78a40dd93ddae514))
+
 # [2.78.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.77.0...v2.78.0) (2026-12-09)
 
 

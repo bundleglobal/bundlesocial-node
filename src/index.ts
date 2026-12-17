@@ -2,53 +2,44 @@ import {
   Client,
   type OpenAPIConfig,
   OpenAPI,
-  PostGetResponse,
-  CommentGetResponse,
-  TeamGetTeamResponse,
-  PostImportGetImportedPostsResponse,
+  type WebhookEvent as GeneratedWebhookEvent,
+  type WebhookEventPostExternallyDeleted,
 } from '../client';
 import crypto from 'crypto';
 
-export const webhookEventTypes = [
-  "post.published",
-  "post.externally-deleted",
-  "comment.published",
-  "team.created",
-  "team.updated",
-  "team.deleted",
-  "social-account.created",
-  "social-account.updated",
-  "social-account.deleted",
-] as const;
+/** Every webhook delivery body, generated from the API's OpenAPI document. */
+export type WebhookEvent = GeneratedWebhookEvent;
 
-export type WebhookEventType = typeof webhookEventTypes[number];
+export type WebhookEventType = WebhookEvent["type"];
 
-type SocialAccount = TeamGetTeamResponse["socialAccounts"][number];
+// A Record keyed by the generated types: a missing or unknown event fails to compile.
+const WEBHOOK_EVENT_TYPES: Record<WebhookEventType, true> = {
+  "post.published": true,
+  "post.externally-deleted": true,
+  "post-quota.low": true,
+  "post-quota.exhausted": true,
+  "comment.published": true,
+  "comment.received": true,
+  "mention.received": true,
+  "team.created": true,
+  "team.updated": true,
+  "team.deleted": true,
+  "social-account.created": true,
+  "social-account.updated": true,
+  "social-account.deleted": true,
+  "credit.low-balance": true,
+  "credit.exhausted": true,
+  "conversation.created": true,
+  "conversation.updated": true,
+  "conversation.message.created": true,
+  "conversation.message.updated": true,
+  "conversation.read.updated": true,
+};
+
+export const webhookEventTypes = Object.keys(WEBHOOK_EVENT_TYPES) as readonly WebhookEventType[];
 
 /** The profile post that was deleted on the platform, plus where it belongs. */
-export type PostExternallyDeletedEventData = Omit<PostImportGetImportedPostsResponse["posts"][number], "analytics"> & {
-  teamId: string;
-  socialAccountType: SocialAccount["type"];
-};
-
-type WebhookEventMap = {
-  "post.published": PostGetResponse;
-  "post.externally-deleted": PostExternallyDeletedEventData;
-  "comment.published": CommentGetResponse;
-  "team.created": TeamGetTeamResponse;
-  "team.updated": TeamGetTeamResponse;
-  "team.deleted": TeamGetTeamResponse;
-  "social-account.created": TeamGetTeamResponse["socialAccounts"][number];
-  "social-account.updated": TeamGetTeamResponse["socialAccounts"][number];
-  "social-account.deleted": TeamGetTeamResponse["socialAccounts"][number];
-};
-
-export type WebhookEvent = {
-  [K in keyof WebhookEventMap]: {
-    type: K;
-    data: WebhookEventMap[K];
-  }
-}[keyof WebhookEventMap];
+export type PostExternallyDeletedEventData = WebhookEventPostExternallyDeleted["data"];
 
 class Webhooks {
   constructor() {}

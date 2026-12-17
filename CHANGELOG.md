@@ -1,3 +1,10 @@
+# [2.79.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.78.1...v2.79.0) (2026-12-17)
+
+
+### Features
+
+* Facebook AI label on published posts, webhook event types for every event ([#180](https://github.com/bundleglobal/bundlesocial-node/issues/180)) ([b615d2b](https://github.com/bundleglobal/bundlesocial-node/commit/b615d2b910429235d9f3bef2c98748733bd9ac13))
+
 ## [2.78.1](https://github.com/bundleglobal/bundlesocial-node/compare/v2.78.0...v2.78.1) (2026-12-09)
 
 

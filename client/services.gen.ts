@@ -5281,7 +5281,7 @@ export class MiscService {
     
     /**
      * Edit an existing Facebook post
-     * Update the message/content of a published Facebook post or reel. Note: Only text content can be edited, media cannot be changed.
+     * Update the message/content of a published Facebook post or reel, or add/remove Facebook's AI-generated label with `isAiGenerated`. Note: Only text content can be edited, media cannot be changed.
      * @param data The data for the request.
      * @param data.requestBody Body
      * @returns unknown 200

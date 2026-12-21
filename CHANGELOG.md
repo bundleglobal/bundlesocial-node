@@ -1,3 +1,10 @@
+# [2.80.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.79.0...v2.80.0) (2026-12-21)
+
+
+### Features
+
+* Instagram caption polls, Snapchat story details on published posts ([#181](https://github.com/bundleglobal/bundlesocial-node/issues/181)) ([d456e7b](https://github.com/bundleglobal/bundlesocial-node/commit/d456e7b999f97fc6c23dce3bb216a5b8c6262954))
+
 # [2.79.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.78.1...v2.79.0) (2026-12-17)
 
 

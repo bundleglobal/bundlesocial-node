@@ -186,6 +186,31 @@ export type WebhookEventPostPublished = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -790,6 +815,12 @@ export type WebhookEventPostPublished = {
                  * When the media ids were uploaded; Snap expires them after 24h.
                  */
                 mediaUploadedAt?: string | null;
+                storyId?: string | null;
+                /**
+                 * When Snapchat accepted the post.
+                 */
+                publishedAt?: string | null;
+                storyLookup?: 'NOT_FOUND' | null;
                 permalink?: string | null;
                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
             } | null;
@@ -955,6 +986,8 @@ export type retryability = 'retryable' | 'non_retryable' | 'unknown';
  * Custom thumbnail state. Shorts stay PENDING until YouTube finishes processing the video.
  */
 export type thumbnailStatus = 'PENDING' | 'APPLIED' | 'FAILED';
+
+export type storyLookup = 'NOT_FOUND';
 
 /**
  * A comment finished processing. `status` is `POSTED` or `ERROR`.
@@ -4882,6 +4915,31 @@ export type PostGetByReferenceKeyResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -5486,6 +5544,12 @@ export type PostGetByReferenceKeyResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -5781,6 +5845,31 @@ export type PostGetResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -6385,6 +6474,12 @@ export type PostGetResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -6678,6 +6773,31 @@ export type PostUpdateData = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -7202,6 +7322,31 @@ export type PostUpdateResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -7806,6 +7951,12 @@ export type PostUpdateResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -8015,6 +8166,31 @@ export type PostDeleteResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -8619,6 +8795,12 @@ export type PostDeleteResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -8827,6 +9009,31 @@ export type PostGetListResponse = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -9431,6 +9638,12 @@ export type PostGetListResponse = {
                  * When the media ids were uploaded; Snap expires them after 24h.
                  */
                 mediaUploadedAt?: string | null;
+                storyId?: string | null;
+                /**
+                 * When Snapchat accepted the post.
+                 */
+                publishedAt?: string | null;
+                storyLookup?: 'NOT_FOUND' | null;
                 permalink?: string | null;
                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
             } | null;
@@ -9712,6 +9925,31 @@ export type PostCreateData = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -10236,6 +10474,31 @@ export type PostCreateResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -10840,6 +11103,12 @@ export type PostCreateResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -11049,6 +11318,31 @@ export type PostRetryResponse = {
              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
              */
             isAiGenerated?: boolean | null;
+            /**
+             * A caption poll; the caption is the question.
+             */
+            poll?: {
+                /**
+                 * First poll option (required).
+                 */
+                optionA: string;
+                /**
+                 * Second poll option (required).
+                 */
+                optionB: string;
+                /**
+                 * Third poll option (optional).
+                 */
+                optionC?: string | null;
+                /**
+                 * Fourth poll option (optional).
+                 */
+                optionD?: string | null;
+            } | null;
+            /**
+             * Keep the poll open longer than the default.
+             */
+            isPollDurationExtended?: boolean | null;
         } | null;
         THREADS?: {
             text?: string | null;
@@ -11653,6 +11947,12 @@ export type PostRetryResponse = {
              * When the media ids were uploaded; Snap expires them after 24h.
              */
             mediaUploadedAt?: string | null;
+            storyId?: string | null;
+            /**
+             * When Snapchat accepted the post.
+             */
+            publishedAt?: string | null;
+            storyLookup?: 'NOT_FOUND' | null;
             permalink?: string | null;
             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
         } | null;
@@ -11969,6 +12269,31 @@ export type AnalyticsGetPostAnalyticsResponse = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -12573,6 +12898,12 @@ export type AnalyticsGetPostAnalyticsResponse = {
                  * When the media ids were uploaded; Snap expires them after 24h.
                  */
                 mediaUploadedAt?: string | null;
+                storyId?: string | null;
+                /**
+                 * When Snapchat accepted the post.
+                 */
+                publishedAt?: string | null;
+                storyLookup?: 'NOT_FOUND' | null;
                 permalink?: string | null;
                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
             } | null;
@@ -12877,6 +13208,31 @@ export type AnalyticsGetPostAnalyticsRawResponse = {
                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                  */
                 isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
             } | null;
             THREADS?: {
                 text?: string | null;
@@ -13481,6 +13837,12 @@ export type AnalyticsGetPostAnalyticsRawResponse = {
                  * When the media ids were uploaded; Snap expires them after 24h.
                  */
                 mediaUploadedAt?: string | null;
+                storyId?: string | null;
+                /**
+                 * When Snapchat accepted the post.
+                 */
+                publishedAt?: string | null;
+                storyLookup?: 'NOT_FOUND' | null;
                 permalink?: string | null;
                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
             } | null;
@@ -33396,6 +33758,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -34000,6 +34387,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -34404,6 +34797,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -35008,6 +35426,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -35410,6 +35834,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -36014,6 +36463,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -36341,6 +36796,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -36945,6 +37425,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -37250,6 +37736,31 @@ export type $OpenApiTs = {
                                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                                  */
                                 isAiGenerated?: boolean | null;
+                                /**
+                                 * A caption poll; the caption is the question.
+                                 */
+                                poll?: {
+                                    /**
+                                     * First poll option (required).
+                                     */
+                                    optionA: string;
+                                    /**
+                                     * Second poll option (required).
+                                     */
+                                    optionB: string;
+                                    /**
+                                     * Third poll option (optional).
+                                     */
+                                    optionC?: string | null;
+                                    /**
+                                     * Fourth poll option (optional).
+                                     */
+                                    optionD?: string | null;
+                                } | null;
+                                /**
+                                 * Keep the poll open longer than the default.
+                                 */
+                                isPollDurationExtended?: boolean | null;
                             } | null;
                             THREADS?: {
                                 text?: string | null;
@@ -37854,6 +38365,12 @@ export type $OpenApiTs = {
                                  * When the media ids were uploaded; Snap expires them after 24h.
                                  */
                                 mediaUploadedAt?: string | null;
+                                storyId?: string | null;
+                                /**
+                                 * When Snapchat accepted the post.
+                                 */
+                                publishedAt?: string | null;
+                                storyLookup?: 'NOT_FOUND' | null;
                                 permalink?: string | null;
                                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                             } | null;
@@ -38244,6 +38761,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -38848,6 +39390,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -39177,6 +39725,31 @@ export type $OpenApiTs = {
                              * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                              */
                             isAiGenerated?: boolean | null;
+                            /**
+                             * A caption poll; the caption is the question.
+                             */
+                            poll?: {
+                                /**
+                                 * First poll option (required).
+                                 */
+                                optionA: string;
+                                /**
+                                 * Second poll option (required).
+                                 */
+                                optionB: string;
+                                /**
+                                 * Third poll option (optional).
+                                 */
+                                optionC?: string | null;
+                                /**
+                                 * Fourth poll option (optional).
+                                 */
+                                optionD?: string | null;
+                            } | null;
+                            /**
+                             * Keep the poll open longer than the default.
+                             */
+                            isPollDurationExtended?: boolean | null;
                         } | null;
                         THREADS?: {
                             text?: string | null;
@@ -39781,6 +40354,12 @@ export type $OpenApiTs = {
                              * When the media ids were uploaded; Snap expires them after 24h.
                              */
                             mediaUploadedAt?: string | null;
+                            storyId?: string | null;
+                            /**
+                             * When Snapchat accepted the post.
+                             */
+                            publishedAt?: string | null;
+                            storyLookup?: 'NOT_FOUND' | null;
                             permalink?: string | null;
                             status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                         } | null;
@@ -40523,6 +41102,31 @@ export type $OpenApiTs = {
                                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                                  */
                                 isAiGenerated?: boolean | null;
+                                /**
+                                 * A caption poll; the caption is the question.
+                                 */
+                                poll?: {
+                                    /**
+                                     * First poll option (required).
+                                     */
+                                    optionA: string;
+                                    /**
+                                     * Second poll option (required).
+                                     */
+                                    optionB: string;
+                                    /**
+                                     * Third poll option (optional).
+                                     */
+                                    optionC?: string | null;
+                                    /**
+                                     * Fourth poll option (optional).
+                                     */
+                                    optionD?: string | null;
+                                } | null;
+                                /**
+                                 * Keep the poll open longer than the default.
+                                 */
+                                isPollDurationExtended?: boolean | null;
                             } | null;
                             THREADS?: {
                                 text?: string | null;
@@ -41127,6 +41731,12 @@ export type $OpenApiTs = {
                                  * When the media ids were uploaded; Snap expires them after 24h.
                                  */
                                 mediaUploadedAt?: string | null;
+                                storyId?: string | null;
+                                /**
+                                 * When Snapchat accepted the post.
+                                 */
+                                publishedAt?: string | null;
+                                storyLookup?: 'NOT_FOUND' | null;
                                 permalink?: string | null;
                                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                             } | null;
@@ -41646,6 +42256,31 @@ export type $OpenApiTs = {
                                  * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
                                  */
                                 isAiGenerated?: boolean | null;
+                                /**
+                                 * A caption poll; the caption is the question.
+                                 */
+                                poll?: {
+                                    /**
+                                     * First poll option (required).
+                                     */
+                                    optionA: string;
+                                    /**
+                                     * Second poll option (required).
+                                     */
+                                    optionB: string;
+                                    /**
+                                     * Third poll option (optional).
+                                     */
+                                    optionC?: string | null;
+                                    /**
+                                     * Fourth poll option (optional).
+                                     */
+                                    optionD?: string | null;
+                                } | null;
+                                /**
+                                 * Keep the poll open longer than the default.
+                                 */
+                                isPollDurationExtended?: boolean | null;
                             } | null;
                             THREADS?: {
                                 text?: string | null;
@@ -42250,6 +42885,12 @@ export type $OpenApiTs = {
                                  * When the media ids were uploaded; Snap expires them after 24h.
                                  */
                                 mediaUploadedAt?: string | null;
+                                storyId?: string | null;
+                                /**
+                                 * When Snapchat accepted the post.
+                                 */
+                                publishedAt?: string | null;
+                                storyLookup?: 'NOT_FOUND' | null;
                                 permalink?: string | null;
                                 status?: 'MEDIA_UPLOADED' | 'MEDIA_PROCESSING' | 'PUBLISHED' | null;
                             } | null;

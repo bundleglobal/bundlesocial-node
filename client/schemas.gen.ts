@@ -493,6 +493,45 @@ export const $WebhookEventPostPublished = {
                                     type: 'boolean',
                                     nullable: true,
                                     description: "Set to true if the content was generated or modified by AI. Adds Instagram's AI content label."
+                                },
+                                poll: {
+                                    type: 'object',
+                                    properties: {
+                                        optionA: {
+                                            type: 'string',
+                                            minLength: 1,
+                                            maxLength: 25,
+                                            description: 'First poll option (required).'
+                                        },
+                                        optionB: {
+                                            type: 'string',
+                                            minLength: 1,
+                                            maxLength: 25,
+                                            description: 'Second poll option (required).'
+                                        },
+                                        optionC: {
+                                            type: 'string',
+                                            minLength: 1,
+                                            maxLength: 25,
+                                            nullable: true,
+                                            description: 'Third poll option (optional).'
+                                        },
+                                        optionD: {
+                                            type: 'string',
+                                            minLength: 1,
+                                            maxLength: 25,
+                                            nullable: true,
+                                            description: 'Fourth poll option (optional).'
+                                        }
+                                    },
+                                    required: ['optionA', 'optionB'],
+                                    description: 'A caption poll; the caption is the question.',
+                                    nullable: true
+                                },
+                                isPollDurationExtended: {
+                                    type: 'boolean',
+                                    nullable: true,
+                                    description: 'Keep the poll open longer than the default.'
                                 }
                             },
                             nullable: true
@@ -2214,6 +2253,20 @@ export const $WebhookEventPostPublished = {
                                     type: 'string',
                                     nullable: true,
                                     description: 'When the media ids were uploaded; Snap expires them after 24h.'
+                                },
+                                storyId: {
+                                    type: 'string',
+                                    nullable: true
+                                },
+                                publishedAt: {
+                                    type: 'string',
+                                    nullable: true,
+                                    description: 'When Snapchat accepted the post.'
+                                },
+                                storyLookup: {
+                                    type: 'string',
+                                    enum: ['NOT_FOUND'],
+                                    nullable: true
                                 },
                                 permalink: {
                                     type: 'string',

@@ -1,3 +1,10 @@
+# [2.81.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.80.0...v2.81.0) (2026-12-29)
+
+
+### Features
+
+* posting queue, post validation, private reply buttons and one answer per person ([#182](https://github.com/bundleglobal/bundlesocial-node/issues/182)) ([7e5a1db](https://github.com/bundleglobal/bundlesocial-node/commit/7e5a1db4ba998e213313e5622ad6d9230a1497e1))
+
 # [2.80.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.79.0...v2.80.0) (2026-12-21)
 
 

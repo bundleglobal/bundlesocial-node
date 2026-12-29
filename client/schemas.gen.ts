@@ -2601,10 +2601,6 @@ export const $WebhookEventPostPublished = {
                                                         avatar: {
                                                             type: 'string',
                                                             nullable: true
-                                                        },
-                                                        url: {
-                                                            type: 'string',
-                                                            nullable: true
                                                         }
                                                     },
                                                     nullable: true
@@ -3787,10 +3783,6 @@ export const $WebhookEventCommentPublished = {
                                                         avatar: {
                                                             type: 'string',
                                                             nullable: true
-                                                        },
-                                                        url: {
-                                                            type: 'string',
-                                                            nullable: true
                                                         }
                                                     },
                                                     nullable: true
@@ -4337,10 +4329,6 @@ export const $WebhookEventTeamCreated = {
                                                     nullable: true
                                                 },
                                                 avatar: {
-                                                    type: 'string',
-                                                    nullable: true
-                                                },
-                                                url: {
                                                     type: 'string',
                                                     nullable: true
                                                 }
@@ -5018,10 +5006,6 @@ export const $WebhookEventTeamUpdated = {
                                                 avatar: {
                                                     type: 'string',
                                                     nullable: true
-                                                },
-                                                url: {
-                                                    type: 'string',
-                                                    nullable: true
                                                 }
                                             },
                                             nullable: true
@@ -5697,10 +5681,6 @@ export const $WebhookEventTeamDeleted = {
                                                 avatar: {
                                                     type: 'string',
                                                     nullable: true
-                                                },
-                                                url: {
-                                                    type: 'string',
-                                                    nullable: true
                                                 }
                                             },
                                             nullable: true
@@ -6038,10 +6018,6 @@ export const $WebhookEventSocialAccountCreated = {
                                     avatar: {
                                         type: 'string',
                                         nullable: true
-                                    },
-                                    url: {
-                                        type: 'string',
-                                        nullable: true
                                     }
                                 },
                                 nullable: true
@@ -6330,10 +6306,6 @@ export const $WebhookEventSocialAccountUpdated = {
                                     avatar: {
                                         type: 'string',
                                         nullable: true
-                                    },
-                                    url: {
-                                        type: 'string',
-                                        nullable: true
                                     }
                                 },
                                 nullable: true
@@ -6620,10 +6592,6 @@ export const $WebhookEventSocialAccountDeleted = {
                                         nullable: true
                                     },
                                     avatar: {
-                                        type: 'string',
-                                        nullable: true
-                                    },
-                                    url: {
                                         type: 'string',
                                         nullable: true
                                     }
@@ -7352,10 +7320,6 @@ export const $WebhookEventConversationCreated = {
                                             avatar: {
                                                 type: 'string',
                                                 nullable: true
-                                            },
-                                            url: {
-                                                type: 'string',
-                                                nullable: true
                                             }
                                         },
                                         nullable: true
@@ -7688,10 +7652,6 @@ export const $WebhookEventConversationUpdated = {
                                                 nullable: true
                                             },
                                             avatar: {
-                                                type: 'string',
-                                                nullable: true
-                                            },
-                                            url: {
                                                 type: 'string',
                                                 nullable: true
                                             }
@@ -9056,10 +9016,6 @@ export const $WebhookEventConversationReadUpdated = {
                                                 nullable: true
                                             },
                                             avatar: {
-                                                type: 'string',
-                                                nullable: true
-                                            },
-                                            url: {
                                                 type: 'string',
                                                 nullable: true
                                             }

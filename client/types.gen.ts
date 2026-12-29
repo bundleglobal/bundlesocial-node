@@ -904,7 +904,6 @@ export type WebhookEventPostPublished = {
                         id?: string | null;
                         name?: string | null;
                         avatar?: string | null;
-                        url?: string | null;
                     } | null;
                     metadata?: {
                         allowImages?: boolean | null;
@@ -1264,7 +1263,6 @@ export type WebhookEventCommentPublished = {
                         id?: string | null;
                         name?: string | null;
                         avatar?: string | null;
-                        url?: string | null;
                     } | null;
                     metadata?: {
                         allowImages?: boolean | null;
@@ -1418,7 +1416,6 @@ export type WebhookEventTeamCreated = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -1608,7 +1605,6 @@ export type WebhookEventTeamUpdated = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -1796,7 +1792,6 @@ export type WebhookEventTeamDeleted = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -1889,7 +1884,6 @@ export type WebhookEventSocialAccountCreated = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -2006,7 +2000,6 @@ export type WebhookEventSocialAccountUpdated = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -2107,7 +2100,6 @@ export type WebhookEventSocialAccountDeleted = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -2351,7 +2343,6 @@ export type WebhookEventConversationCreated = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -2451,7 +2442,6 @@ export type WebhookEventConversationUpdated = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -2796,7 +2786,6 @@ export type WebhookEventConversationReadUpdated = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -3366,7 +3355,6 @@ export type TeamGetTeamResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -3595,7 +3583,6 @@ export type TeamGetListResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -3772,7 +3759,6 @@ export type SocialAccountDisconnectResponse = {
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -3832,7 +3818,6 @@ export type SocialAccountSetChannelResponse = {
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -3891,7 +3876,6 @@ export type SocialAccountUnsetChannelResponse = {
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -3950,7 +3934,6 @@ export type SocialAccountRefreshChannelsResponse = {
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -4135,7 +4118,6 @@ export type SocialAccountProfileRefreshResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -4195,7 +4177,6 @@ export type SocialAccountGetByTypeResponse = {
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -4259,7 +4240,6 @@ export type SocialAccountCopyResponse = Array<{
             id?: string | null;
             name?: string | null;
             avatar?: string | null;
-            url?: string | null;
         } | null;
         metadata?: {
             allowImages?: boolean | null;
@@ -4314,7 +4294,6 @@ export type SocialAccountGetAccountsToDeleteResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -5633,7 +5612,6 @@ export type PostGetByReferenceKeyResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -5658,6 +5636,69 @@ export type PostGetByReferenceKeyResponse = {
             deletedAt?: string | null;
         };
     }>;
+};
+
+export type PostGetQueueData = {
+    teamId: string;
+};
+
+export type PostGetQueueResponse = {
+    /**
+     * Null until the team's queue is set for the first time.
+     */
+    timezone: string | null;
+    slots: Array<{
+        day: 'SUNDAY' | 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY';
+        /**
+         * Local time in the queue's time zone, HH:MM, 24 hours.
+         */
+        time: string;
+    }>;
+    /**
+     * The next free slots, soonest first, up to 10.
+     */
+    nextSlots: Array<(string | null)>;
+};
+
+export type PostSetQueueData = {
+    /**
+     * Body
+     */
+    requestBody?: {
+        /**
+         * IANA time zone of the slots, e.g. Europe/Warsaw.
+         */
+        timezone: string;
+        /**
+         * Weekly slots. An empty list turns the queue off.
+         */
+        slots: Array<{
+            day: 'SUNDAY' | 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY';
+            /**
+             * Local time in the queue's time zone, HH:MM, 24 hours.
+             */
+            time: string;
+        }>;
+    };
+    teamId: string;
+};
+
+export type PostSetQueueResponse = {
+    /**
+     * Null until the team's queue is set for the first time.
+     */
+    timezone: string | null;
+    slots: Array<{
+        day: 'SUNDAY' | 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY';
+        /**
+         * Local time in the queue's time zone, HH:MM, 24 hours.
+         */
+        time: string;
+    }>;
+    /**
+     * The next free slots, soonest first, up to 10.
+     */
+    nextSlots: Array<(string | null)>;
 };
 
 export type PostGetData = {
@@ -6563,7 +6604,6 @@ export type PostGetResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -6598,6 +6638,9 @@ export type PostUpdateData = {
     requestBody?: {
         title?: string;
         referenceKey?: string | null;
+        /**
+         * When to publish. On create, required unless `addToQueue` is true.
+         */
         postDate?: string;
         status?: 'DRAFT' | 'SCHEDULED';
         socialAccountTypes?: Array<('TIKTOK' | 'YOUTUBE' | 'INSTAGRAM' | 'FACEBOOK' | 'TWITTER' | 'THREADS' | 'LINKEDIN' | 'PINTEREST' | 'REDDIT' | 'MASTODON' | 'DISCORD' | 'SLACK' | 'BLUESKY' | 'GOOGLE_BUSINESS' | 'SNAPCHAT')>;
@@ -7138,6 +7181,10 @@ export type PostUpdateData = {
             SLACK?: string | null;
             BLUESKY?: string | null;
         } | null;
+        /**
+         * Schedule the post at the next free slot of the team's posting queue. Send it instead of `postDate`, with status SCHEDULED. Days on which an account is at its daily post limit are skipped.
+         */
+        addToQueue?: boolean | null;
     };
 };
 
@@ -9713,7 +9760,6 @@ export type PostGetListResponse = {
                         id?: string | null;
                         name?: string | null;
                         avatar?: string | null;
-                        url?: string | null;
                     } | null;
                     metadata?: {
                         allowImages?: boolean | null;
@@ -9750,7 +9796,10 @@ export type PostCreateData = {
         teamId: string;
         title: string;
         referenceKey?: string | null;
-        postDate: string;
+        /**
+         * When to publish. On create, required unless `addToQueue` is true.
+         */
+        postDate?: string;
         status: 'DRAFT' | 'SCHEDULED';
         socialAccountTypes: Array<('TIKTOK' | 'YOUTUBE' | 'INSTAGRAM' | 'FACEBOOK' | 'TWITTER' | 'THREADS' | 'LINKEDIN' | 'PINTEREST' | 'REDDIT' | 'MASTODON' | 'DISCORD' | 'SLACK' | 'BLUESKY' | 'GOOGLE_BUSINESS' | 'SNAPCHAT')>;
         data: {
@@ -10290,6 +10339,10 @@ export type PostCreateData = {
             SLACK?: string | null;
             BLUESKY?: string | null;
         } | null;
+        /**
+         * Schedule the post at the next free slot of the team's posting queue. Send it instead of `postDate`, with status SCHEDULED. Days on which an account is at its daily post limit are skipped.
+         */
+        addToQueue?: boolean | null;
     };
 };
 
@@ -11131,6 +11184,579 @@ export type PostCreateResponse = {
         SLACK?: string | null;
         BLUESKY?: string | null;
     } | null;
+};
+
+export type PostValidateData = {
+    /**
+     * Body
+     */
+    requestBody?: {
+        teamId: string;
+        title: string;
+        referenceKey?: string | null;
+        /**
+         * When to publish. On create, required unless `addToQueue` is true.
+         */
+        postDate?: string;
+        status: 'DRAFT' | 'SCHEDULED';
+        socialAccountTypes: Array<('TIKTOK' | 'YOUTUBE' | 'INSTAGRAM' | 'FACEBOOK' | 'TWITTER' | 'THREADS' | 'LINKEDIN' | 'PINTEREST' | 'REDDIT' | 'MASTODON' | 'DISCORD' | 'SLACK' | 'BLUESKY' | 'GOOGLE_BUSINESS' | 'SNAPCHAT')>;
+        data: {
+            TWITTER?: {
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                mediaItems?: Array<{
+                    uploadId: string;
+                    /**
+                     * Alternative text for the image, used by screen readers. Applies to images/GIFs only.
+                     */
+                    altText?: string | null;
+                }> | null;
+                replySettings?: 'EVERYONE' | 'FOLLOWING' | 'MENTIONED_USERS' | 'SUBSCRIBERS' | 'VERIFIED' | null;
+                poll?: {
+                    options: Array<(string)>;
+                    durationMinutes: number;
+                } | null;
+                quoteTweetId?: string | null;
+                replyToTweetId?: string | null;
+                subscribersOnly?: boolean | null;
+                thread?: Array<{
+                    text?: string | null;
+                    uploadIds?: Array<(string)> | null;
+                }> | null;
+                tweetStorm?: boolean | null;
+                tweetStormNumbering?: boolean | null;
+                /**
+                 * Set to true if the post contains AI-generated media. Adds X's 'made with AI' label.
+                 */
+                isAiGenerated?: boolean | null;
+            } | null;
+            PINTEREST?: {
+                text?: string | null;
+                description?: string | null;
+                boardName: string;
+                uploadIds?: Array<(string)> | null;
+                carouselItems?: Array<{
+                    uploadId: string;
+                    title?: string | null;
+                    description?: string | null;
+                    link?: string | null;
+                }> | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                /**
+                 * The URL to which the Pin will link to.
+                 */
+                link?: string | null;
+                /**
+                 * The alt text for the image. This is used by screen readers and when the image can't be loaded.
+                 */
+                altText?: string | null;
+                /**
+                 * A note about the Pin. This is not visible to the public.
+                 */
+                note?: string | null;
+                /**
+                 * The dominant color of the image. This is used to display the image before it's loaded.
+                 */
+                dominantColor?: string | null;
+                /**
+                 * Set to true if the Pin content was generated or modified by AI. Adds Pinterest's AI disclosure label.
+                 */
+                isAiGenerated?: boolean | null;
+            } | null;
+            FACEBOOK?: {
+                type?: 'POST' | 'REEL' | 'STORY';
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                mediaItems?: Array<{
+                    uploadId: string;
+                    altText?: string | null;
+                }> | null;
+                /**
+                 * The URL to which the post will link to. Only available for type POST.
+                 */
+                link?: string | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                /**
+                 * Title for video posts (type POST with video only, not REEL or STORY). This is displayed as the video title on Facebook.
+                 */
+                mediaTitle?: string | null;
+                /**
+                 * If passed, instead of publishing immediately, the post will be scheduled for the given date/time directly in Meta scheduler. Local date/time as ISO 8601 string max 30 days in the future.
+                 */
+                nativeScheduleTime?: string | null;
+                /**
+                 * Facebook text background preset ID (colored status), e.g. 1679248482160767 for blue. Only available for type POST without video.
+                 */
+                textFormatPresetId?: string | null;
+                /**
+                 * Set to true if the video was created or edited with AI. Adds Facebook's AI disclosure. Only for type REEL.
+                 */
+                isAiGenerated?: boolean | null;
+            } | null;
+            INSTAGRAM?: {
+                type?: 'POST' | 'REEL' | 'STORY';
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * Alternative text for a single image post.
+                 */
+                altText?: string | null;
+                /**
+                 * Choose a frame of the published video as the cover photo in ms
+                 */
+                thumbnailOffset?: number | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                /**
+                 * For Reels only.When true, indicates that the reel can appear in both the Feed and Reels tabs.When false, indicates the reel can only appear in the Reels tab.
+                 */
+                shareToFeed?: boolean | null;
+                collaborators?: Array<(string)> | null;
+                autoFitImage?: boolean | null;
+                autoCropImage?: boolean | null;
+                tagged?: Array<{
+                    username: string;
+                    x?: number;
+                    y?: number;
+                }> | null;
+                carouselItems?: Array<{
+                    uploadId: string;
+                    altText?: string | null;
+                    tagged?: Array<{
+                        username: string;
+                        x: number;
+                        y: number;
+                    }> | null;
+                }> | null;
+                locationId?: string | null;
+                /**
+                 * For Reels only. Trial reels are only shared to non-followers.
+                 */
+                trialParams?: {
+                    graduationStrategy: 'MANUAL' | 'SS_PERFORMANCE';
+                } | null;
+                /**
+                 * Enables the native "Paid partnership" disclosure label.
+                 */
+                isPaidPartnership?: boolean | null;
+                /**
+                 * Up to 2 Instagram usernames of the brands tagged as paid-partnership sponsors.
+                 */
+                brandedContentSponsors?: Array<(string)> | null;
+                /**
+                 * Information about the Instagram audio asset used for Reels publishing.
+                 */
+                musicSoundInfo?: {
+                    /**
+                     * Use audio_id from Instagram Audio API search endpoint.
+                     */
+                    musicSoundId: string;
+                    /**
+                     * Audio volume (0-100).
+                     */
+                    musicSoundVolume?: number | null;
+                    /**
+                     * Background volume of the original video sound (0-100).
+                     */
+                    videoOriginalSoundVolume?: number | null;
+                } | null;
+                /**
+                 * Set to true if the content was generated or modified by AI. Adds Instagram's AI content label.
+                 */
+                isAiGenerated?: boolean | null;
+                /**
+                 * A caption poll; the caption is the question.
+                 */
+                poll?: {
+                    /**
+                     * First poll option (required).
+                     */
+                    optionA: string;
+                    /**
+                     * Second poll option (required).
+                     */
+                    optionB: string;
+                    /**
+                     * Third poll option (optional).
+                     */
+                    optionC?: string | null;
+                    /**
+                     * Fourth poll option (optional).
+                     */
+                    optionD?: string | null;
+                } | null;
+                /**
+                 * Keep the poll open longer than the default.
+                 */
+                isPollDurationExtended?: boolean | null;
+            } | null;
+            THREADS?: {
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                mediaItems?: Array<{
+                    uploadId: string;
+                    altText?: string | null;
+                }> | null;
+                topicTag?: string | null;
+                replyControl?: 'everyone' | 'accounts_you_follow' | 'mentioned_only' | 'parent_post_author_only' | 'followers_only' | null;
+                locationId?: string | null;
+                locationName?: string | null;
+                linkAttachment?: string | null;
+                poll?: {
+                    optionA: string;
+                    optionB: string;
+                    optionC?: string | null;
+                    optionD?: string | null;
+                } | null;
+                gif?: {
+                    gifId: string;
+                    provider?: 'GIPHY';
+                } | null;
+                allowlistedCountryCodes?: Array<(string)> | null;
+                crosspostToInstagramStory?: boolean | null;
+                crosspostToInstagramStoryDarkMode?: boolean | null;
+                isGhostPost?: boolean | null;
+            } | null;
+            TIKTOK?: {
+                type?: 'VIDEO' | 'IMAGE';
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                privacy?: 'SELF_ONLY' | 'PUBLIC_TO_EVERYONE' | 'MUTUAL_FOLLOW_FRIENDS' | 'FOLLOWER_OF_CREATOR' | null;
+                photoCoverIndex?: number | null;
+                /**
+                 * Set to true if the video is a paid partnership to promote a third-party business.
+                 */
+                isBrandContent?: boolean | null;
+                /**
+                 * Set to true if this video is promoting the creator's own business.
+                 */
+                isOrganicBrandContent?: boolean | null;
+                /**
+                 * If set to true, other TikTok users will not be allowed to make comments on this post.
+                 */
+                disableComments?: boolean | null;
+                /**
+                 * If set to true, other TikTok users will not be allowed to make Stitches using this post.
+                 */
+                disableDuet?: boolean | null;
+                /**
+                 * If set to true, other TikTok users will not be allowed to make Duets using this post.
+                 */
+                disableStitch?: boolean | null;
+                /**
+                 * Choose a frame of the published video as the cover photo in ms
+                 */
+                thumbnailOffset?: number | null;
+                /**
+                 * Set to true if this video is AI generated.
+                 */
+                isAiGenerated?: boolean | null;
+                /**
+                 * If set to true, TikTok will automatically add music to the photos.
+                 */
+                autoAddMusic?: boolean | null;
+                autoScale?: boolean | null;
+                /**
+                 * If set to true, upload post as draft.
+                 */
+                uploadToDraft?: boolean | null;
+                /**
+                 * Information about the commercial sound (track) used for TikTok publishing.
+                 */
+                musicSoundInfo?: {
+                    /**
+                     * Use song_clip_id from CML trending list (full_duration_song_clip or trending_song_clip).
+                     */
+                    musicSoundId: string;
+                    /**
+                     * Commercial sound volume (0-100).
+                     */
+                    musicSoundVolume?: number | null;
+                    /**
+                     * Starting point of the commercial sound in milliseconds.
+                     */
+                    musicSoundStart?: number | null;
+                    /**
+                     * Ending point of the commercial sound in milliseconds.
+                     */
+                    musicSoundEnd?: number | null;
+                    /**
+                     * Background volume of the original video sound (0-100).
+                     */
+                    videoOriginalSoundVolume?: number | null;
+                } | null;
+                /**
+                 * Title of the photo post (IMAGE only).
+                 */
+                title?: string | null;
+                /**
+                 * TikTok location tag ID.
+                 */
+                locationId?: string | null;
+                /**
+                 * Name of the TikTok location tag.
+                 */
+                locationName?: string | null;
+                /**
+                 * TikTok Shop product linked to a shoppable video.
+                 */
+                shopProduct?: {
+                    id: string;
+                    anchorTitle: string;
+                } | null;
+            } | null;
+            LINKEDIN?: {
+                text: string;
+                uploadIds?: Array<(string)> | null;
+                mediaItems?: Array<{
+                    uploadId: string;
+                    altText?: string | null;
+                }> | null;
+                /**
+                 * Optional URL for LinkedIn article preview post.
+                 */
+                link?: string | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                /**
+                 * Title for video or document posts. If not provided for videos, LinkedIn displays the posting date under the video.
+                 */
+                mediaTitle?: string | null;
+                privacy?: 'CONNECTIONS' | 'PUBLIC' | 'LOGGED_IN' | 'CONTAINER' | null;
+                /**
+                 * Set to true if the post shouldn't be displayed in the main feed.
+                 */
+                hideFromFeed?: boolean | null;
+                /**
+                 * Set to true if the post is not allowed to be reshared.
+                 */
+                disableReshare?: boolean | null;
+                /**
+                 * A poll (question up to 140 characters, 2-4 options up to 30 characters each). Cannot be combined with media or a link. Polls cannot be edited after publishing.
+                 */
+                poll?: {
+                    question: string;
+                    options: Array<(string)>;
+                    duration?: 'ONE_DAY' | 'THREE_DAYS' | 'SEVEN_DAYS' | 'FOURTEEN_DAYS';
+                } | null;
+            } | null;
+            YOUTUBE?: {
+                type?: 'VIDEO' | 'SHORT';
+                uploadIds?: Array<(string)> | null;
+                text?: string | null;
+                description?: string | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                privacy?: 'PRIVATE' | 'PUBLIC' | 'UNLISTED' | null;
+                /**
+                 * BCP-47 language code for the video's title and description, e.g. "en" or "pl".
+                 */
+                defaultLanguage?: string | null;
+                /**
+                 * BCP-47 language code for the video's default audio track, e.g. "en" or "pl".
+                 */
+                defaultAudioLanguage?: string | null;
+                /**
+                 * Set to true if the video is made for kids.
+                 */
+                madeForKids?: boolean | null;
+                /**
+                 * Set to true if video contains AI generated content
+                 */
+                containsSyntheticMedia?: boolean | null;
+                /**
+                 * Set to true if video has paid product placement
+                 */
+                hasPaidProductPlacement?: boolean | null;
+                /**
+                 * Whether other websites can embed the video. When omitted, YouTube's own default applies.
+                 */
+                embeddable?: boolean | null;
+            } | null;
+            REDDIT?: {
+                /**
+                 * Subreddit name. Example: r/subredditName or u/username
+                 */
+                sr: string;
+                text: string;
+                description?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * The URL to which the post will link to.
+                 */
+                link?: string | null;
+                /**
+                 * Set to true if the post is NSFW.
+                 */
+                nsfw?: boolean | null;
+                /**
+                 * Flair ID for the post. Required if the subreddit requires flair selection.
+                 */
+                flairId?: string | null;
+            } | null;
+            DISCORD?: {
+                channelId: string;
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * The username to display as the author of the message.
+                 */
+                username?: string | null;
+                /**
+                 * Avatar url to display as the author of the message.
+                 */
+                avatarUrl?: string | null;
+            } | null;
+            SLACK?: {
+                channelId: string;
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * The username to display as the author of the message.
+                 */
+                username?: string | null;
+                /**
+                 * Avatar url to display as the author of the message.
+                 */
+                avatarUrl?: string | null;
+            } | null;
+            MASTODON?: {
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * The URL to image uploaded on bundle.social.
+                 */
+                thumbnail?: string | null;
+                privacy?: 'PUBLIC' | 'UNLISTED' | 'PRIVATE' | 'DIRECT' | null;
+                spoiler?: string | null;
+            } | null;
+            BLUESKY?: {
+                text?: string | null;
+                uploadIds?: Array<(string)> | null;
+                /**
+                 * Extra hashtags (without #), up to 8.
+                 */
+                tags?: Array<(string)> | null;
+                /**
+                 * Self-labels (content warnings) applied to the post.
+                 */
+                labels?: Array<('!no-unauthenticated' | 'porn' | 'sexual' | 'nudity' | 'graphic-media')> | null;
+                /**
+                 * AT-URI of the post to quote (e.g. at://did.../app.bsky.feed.post/<rkey>).
+                 */
+                quoteUri?: string;
+                /**
+                 * Target URL for the external link card
+                 */
+                externalUrl?: string | null;
+                /**
+                 * Card title for the external link card
+                 */
+                externalTitle?: string | null;
+                /**
+                 * Card description for the external link card
+                 */
+                externalDescription?: string | null;
+                /**
+                 * This should be URL to publicly available image uploaded to bundle.social account.
+                 */
+                thumbnail?: string | null;
+                /**
+                 * Alt text for the video embed.
+                 */
+                videoAlt?: string | null;
+            } | null;
+            GOOGLE_BUSINESS?: {
+                text?: string | null;
+                /**
+                 * IDs of images/videos uploaded to bundle.social.
+                 */
+                uploadIds?: Array<(string)> | null;
+                topicType?: 'STANDARD' | 'EVENT' | 'OFFER' | 'ALERT' | null;
+                /**
+                 * Language tag like 'en' or 'en-US'.
+                 */
+                languageCode?: string | null;
+                callToActionType?: 'BOOK' | 'ORDER' | 'SHOP' | 'LEARN_MORE' | 'SIGN_UP' | 'CALL' | null;
+                callToActionUrl?: string | null;
+                eventTitle?: string | null;
+                eventStartDate?: string | null;
+                eventEndDate?: string | null;
+                offerCouponCode?: string | null;
+                offerRedeemOnlineUrl?: string | null;
+                offerTermsConditions?: string | null;
+                /**
+                 * Alert type for ALERT posts.
+                 */
+                alertType?: 'COVID_19' | null;
+            } | null;
+            SNAPCHAT?: {
+                type?: 'STORY' | 'SPOTLIGHT' | 'SAVED_STORY';
+                uploadIds?: Array<(string)> | null;
+                text?: string | null;
+                title?: string | null;
+                description?: string | null;
+                locale?: string | null;
+                skipSaveToProfile?: boolean | null;
+                storyDuration?: 'ONE_DAY' | 'TWO_DAYS' | 'THREE_DAYS' | 'ONE_WEEK' | null;
+                link?: string | null;
+                linkStickerText?: string | null;
+                linkStickerPlacement?: {
+                    centerX: number;
+                    centerY: number;
+                } | null;
+            } | null;
+        };
+        firstComment?: {
+            TIKTOK?: string | null;
+            YOUTUBE?: string | null;
+            INSTAGRAM?: string | null;
+            FACEBOOK?: string | null;
+            TWITTER?: string | null;
+            THREADS?: string | null;
+            LINKEDIN?: string | null;
+            REDDIT?: string | null;
+            MASTODON?: string | null;
+            DISCORD?: string | null;
+            SLACK?: string | null;
+            BLUESKY?: string | null;
+        } | null;
+        /**
+         * Schedule the post at the next free slot of the team's posting queue. Send it instead of `postDate`, with status SCHEDULED. Days on which an account is at its daily post limit are skipped.
+         */
+        addToQueue?: boolean | null;
+    };
+};
+
+export type PostValidateResponse = {
+    valid: boolean;
+    errors: Array<{
+        /**
+         * Platform the problem belongs to, or null when it concerns the whole post.
+         */
+        platform: 'TIKTOK' | 'YOUTUBE' | 'INSTAGRAM' | 'FACEBOOK' | 'TWITTER' | 'THREADS' | 'LINKEDIN' | 'PINTEREST' | 'REDDIT' | 'MASTODON' | 'DISCORD' | 'SLACK' | 'BLUESKY' | 'GOOGLE_BUSINESS' | 'SNAPCHAT' | null;
+        /**
+         * Field in the request body, e.g. `data.TWITTER.text`. Null for account, media and limit checks.
+         */
+        path: string | null;
+        message: string;
+    }>;
 };
 
 export type PostRetryData = {
@@ -12038,7 +12664,6 @@ export type AnalyticsGetSocialAccountAnalyticsResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -12984,7 +13609,6 @@ export type AnalyticsGetSocialAccountAnalyticsRawResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -15923,7 +16547,6 @@ export type ConversationGetListResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -16015,7 +16638,6 @@ export type ConversationGetResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -16110,7 +16732,6 @@ export type ConversationUpdateResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -16396,7 +17017,6 @@ export type ConversationSendMessageResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -16613,7 +17233,6 @@ export type ConversationReactMessageResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -16827,7 +17446,6 @@ export type ConversationMarkReadResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -16862,6 +17480,25 @@ export type ConversationPrivateReplyData = {
         fetchedCommentId: string;
         content: {
             text: string;
+            /**
+             * Up to 3 buttons under the text, which can then be at most 640 characters. Instagram has no PHONE buttons.
+             */
+            buttons?: Array<({
+    id?: string;
+    type: 'POSTBACK';
+    label: string;
+    payload: string;
+} | {
+    id?: string;
+    type: 'URL';
+    label: string;
+    url: string;
+} | {
+    id?: string;
+    type: 'PHONE';
+    label: string;
+    phoneNumber: string;
+})>;
             attachments?: Array<{
                 type: 'IMAGE' | 'VIDEO' | 'AUDIO' | 'FILE' | 'POST' | 'STORY_MENTION' | 'UNKNOWN';
                 url?: string | null;
@@ -16960,7 +17597,6 @@ export type ConversationPrivateReplyResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -17168,7 +17804,6 @@ export type ConversationArchiveResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -17257,7 +17892,6 @@ export type ConversationOpenResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -17329,6 +17963,10 @@ export type AutomationGetFlowsResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -17491,6 +18129,10 @@ export type AutomationGetFlowsResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -17660,6 +18302,10 @@ export type AutomationCreateFlowData = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -17832,6 +18478,10 @@ export type AutomationCreateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -17994,6 +18644,10 @@ export type AutomationCreateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -18181,6 +18835,10 @@ export type AutomationCopyFlowsResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -18343,6 +19001,10 @@ export type AutomationCopyFlowsResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -18528,6 +19190,10 @@ export type AutomationGetFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -18690,6 +19356,10 @@ export type AutomationGetFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -18857,6 +19527,10 @@ export type AutomationUpdateFlowData = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19029,6 +19703,10 @@ export type AutomationUpdateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19191,6 +19869,10 @@ export type AutomationUpdateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19370,6 +20052,10 @@ export type AutomationDeleteFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19532,6 +20218,10 @@ export type AutomationDeleteFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19697,6 +20387,10 @@ export type AutomationPublishFlowData = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -19869,6 +20563,10 @@ export type AutomationPublishFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20031,6 +20729,10 @@ export type AutomationPublishFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20210,6 +20912,10 @@ export type AutomationPauseFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20372,6 +21078,10 @@ export type AutomationPauseFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20551,6 +21261,10 @@ export type AutomationActivateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20713,6 +21427,10 @@ export type AutomationActivateFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -20892,6 +21610,10 @@ export type AutomationArchiveFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -21054,6 +21776,10 @@ export type AutomationArchiveFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -21291,6 +22017,10 @@ export type AutomationGetFlowExecutionsResponse = {
                          * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                          */
                         platformPostId?: string | null;
+                        /**
+                         * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                         */
+                        oncePerPerson?: boolean;
                     };
                     steps: Array<({
     id?: string;
@@ -21453,6 +22183,10 @@ export type AutomationGetFlowExecutionsResponse = {
                          * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                          */
                         platformPostId?: string | null;
+                        /**
+                         * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                         */
+                        oncePerPerson?: boolean;
                     };
                     steps: Array<({
     id?: string;
@@ -21616,6 +22350,10 @@ export type AutomationGetFlowExecutionsResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -21849,7 +22587,6 @@ export type AutomationGetFlowExecutionsResponse = {
                         id?: string | null;
                         name?: string | null;
                         avatar?: string | null;
-                        url?: string | null;
                     } | null;
                     metadata?: {
                         allowImages?: boolean | null;
@@ -22065,7 +22802,6 @@ export type AutomationGetFlowExecutionsResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -22174,6 +22910,10 @@ export type AutomationGetExecutionResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -22336,6 +23076,10 @@ export type AutomationGetExecutionResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -22499,6 +23243,10 @@ export type AutomationGetExecutionResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -22732,7 +23480,6 @@ export type AutomationGetExecutionResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -22948,7 +23695,6 @@ export type AutomationGetExecutionResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -23073,6 +23819,10 @@ export type AutomationTestFlowResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -23235,6 +23985,10 @@ export type AutomationTestFlowResponse = {
                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                      */
                     platformPostId?: string | null;
+                    /**
+                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                     */
+                    oncePerPerson?: boolean;
                 };
                 steps: Array<({
     id?: string;
@@ -23398,6 +24152,10 @@ export type AutomationTestFlowResponse = {
                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                  */
                 platformPostId?: string | null;
+                /**
+                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                 */
+                oncePerPerson?: boolean;
             };
             steps: Array<({
     id?: string;
@@ -23631,7 +24389,6 @@ export type AutomationTestFlowResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -23847,7 +24604,6 @@ export type AutomationTestFlowResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -23951,7 +24707,6 @@ export type AutomationGetProviderSettingsResponse = {
                     id?: string | null;
                     name?: string | null;
                     avatar?: string | null;
-                    url?: string | null;
                 } | null;
                 metadata?: {
                     allowImages?: boolean | null;
@@ -24076,7 +24831,6 @@ export type AutomationUpsertProviderSettingResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -24170,7 +24924,6 @@ export type AutomationSyncProviderSettingResponse = {
                 id?: string | null;
                 name?: string | null;
                 avatar?: string | null;
-                url?: string | null;
             } | null;
             metadata?: {
                 allowImages?: boolean | null;
@@ -27078,7 +27831,7 @@ export type MiscTiktokGetCommercialMusicTrendingListData = {
     /**
      * Country to rank tracks in.
      */
-    countryCode?: 'US' | 'GB' | 'CA' | 'AU' | 'DE' | 'FR' | 'IT' | 'ES' | 'NL' | 'PL' | 'SE' | 'BR' | 'MX' | 'JP' | 'KR';
+    countryCode?: 'US' | 'GB' | 'CA' | 'AU' | 'DE' | 'FR' | 'IT' | 'ES' | 'NL' | 'PL' | 'SE' | 'BR' | 'MX' | 'JP' | 'KR' | 'SA';
     /**
      * Timeframe for popular tracks ranking.
      */
@@ -27086,7 +27839,7 @@ export type MiscTiktokGetCommercialMusicTrendingListData = {
     /**
      * Genre filter for commercial music results.
      */
-    genre?: 'ROCK' | 'POP' | 'LATIN' | 'METAL' | 'ELECTRONIC' | 'HIP_HOP/RAP' | 'ALTERNATIVE/INDIE' | 'R&B/SOUL' | 'COUNTRY' | 'CLASSICAL' | 'JAZZ' | 'CHILDHOOD' | 'ALTERNATIVE_HIP_HOP' | 'AMBIENT' | 'BOSSA_NOVA' | 'BRAZILIAN_FUNK_STYLE' | 'CHILL_BEATS' | 'CHILLOUT' | 'CHINESE_POP' | 'CHRISTIAN_MUSIC' | 'COUNTRY_POP' | 'DANCE_POP' | 'DISCO' | 'DJ' | 'DRUM&BASS' | 'DUBSTEP' | 'EDM' | 'FUNK' | 'HOUSE' | 'INDIE_POP' | 'J-POP' | 'K-POP' | 'LATIN_POP' | 'LO-FI' | 'OLD_SCHOOL' | 'PUNK' | 'RUSSIAN_POP' | 'SOUL' | 'SOUNDTRACK' | 'SYNTH_POP' | 'TECHNO' | 'TEEN_POP';
+    genre?: 'ROCK' | 'POP' | 'LATIN' | 'METAL' | 'ELECTRONIC' | 'HIP_HOP/RAP' | 'ALTERNATIVE/INDIE' | 'R&B/SOUL' | 'COUNTRY' | 'CLASSICAL' | 'JAZZ' | 'CHILDHOOD' | 'ALTERNATIVE_HIP_HOP' | 'AMBIENT' | 'ARABIC_POP' | 'BOSSA_NOVA' | 'BRAZILIAN_FUNK_STYLE' | 'CHILL_BEATS' | 'CHILLOUT' | 'CHINESE_POP' | 'CHRISTIAN_MUSIC' | 'COUNTRY_POP' | 'DANCE_POP' | 'DISCO' | 'DJ' | 'DRUM&BASS' | 'DUBSTEP' | 'EDM' | 'FUNK' | 'HOUSE' | 'INDIE_POP' | 'J-POP' | 'K-POP' | 'LATIN_POP' | 'LO-FI' | 'OLD_SCHOOL' | 'PUNK' | 'RUSSIAN_POP' | 'SOUL' | 'SOUNDTRACK' | 'SYNTH_POP' | 'TECHNO' | 'TEEN_POP';
     teamId: string;
 };
 
@@ -27394,6 +28147,7 @@ export type PostImportCreateData = {
         withAnalytics?: boolean;
         importCarousels?: boolean;
         onlyLatest?: boolean;
+        includeOlder?: boolean;
         surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL';
         mediaType?: 'VIDEO' | 'IMAGE';
     };
@@ -27407,6 +28161,7 @@ export type PostImportCreateResponse = {
     withAnalytics: boolean;
     importCarousels: boolean;
     onlyLatest: boolean;
+    includeOlder: boolean;
     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
     mediaType?: 'VIDEO' | 'IMAGE' | null;
     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -27435,6 +28190,7 @@ export type PostImportGetStatusResponse = {
         withAnalytics: boolean;
         importCarousels: boolean;
         onlyLatest: boolean;
+        includeOlder: boolean;
         surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
         mediaType?: 'VIDEO' | 'IMAGE' | null;
         status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -27462,6 +28218,7 @@ export type PostImportGetByIdResponse = {
     withAnalytics: boolean;
     importCarousels: boolean;
     onlyLatest: boolean;
+    includeOlder: boolean;
     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
     mediaType?: 'VIDEO' | 'IMAGE' | null;
     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -27563,6 +28320,7 @@ export type PostImportRetryImportResponse = {
     withAnalytics: boolean;
     importCarousels: boolean;
     onlyLatest: boolean;
+    includeOlder: boolean;
     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
     mediaType?: 'VIDEO' | 'IMAGE' | null;
     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -29009,7 +29767,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -29544,7 +30301,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -29988,7 +30744,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -30150,7 +30905,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -30312,7 +31066,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -30474,7 +31227,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -31121,7 +31873,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -31289,7 +32040,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -31451,7 +32201,6 @@ export type $OpenApiTs = {
                             id?: string | null;
                             name?: string | null;
                             avatar?: string | null;
-                            url?: string | null;
                         } | null;
                         metadata?: {
                             allowImages?: boolean | null;
@@ -31614,7 +32363,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -34476,7 +35224,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -34501,6 +35248,266 @@ export type $OpenApiTs = {
                             deletedAt?: string | null;
                         };
                     }>;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
+    '/api/v1/post/queue/{teamId}': {
+        get: {
+            req: PostGetQueueData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    /**
+                     * Null until the team's queue is set for the first time.
+                     */
+                    timezone: string | null;
+                    slots: Array<{
+                        day: 'SUNDAY' | 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY';
+                        /**
+                         * Local time in the queue's time zone, HH:MM, 24 hours.
+                         */
+                        time: string;
+                    }>;
+                    /**
+                     * The next free slots, soonest first, up to 10.
+                     */
+                    nextSlots: Array<(string | null)>;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+        put: {
+            req: PostSetQueueData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    /**
+                     * Null until the team's queue is set for the first time.
+                     */
+                    timezone: string | null;
+                    slots: Array<{
+                        day: 'SUNDAY' | 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY';
+                        /**
+                         * Local time in the queue's time zone, HH:MM, 24 hours.
+                         */
+                        time: string;
+                    }>;
+                    /**
+                     * The next free slots, soonest first, up to 10.
+                     */
+                    nextSlots: Array<(string | null)>;
                 };
                 /**
                  * 400
@@ -35515,7 +36522,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -38440,7 +39446,6 @@ export type $OpenApiTs = {
                                         id?: string | null;
                                         name?: string | null;
                                         avatar?: string | null;
-                                        url?: string | null;
                                     } | null;
                                     metadata?: {
                                         allowImages?: boolean | null;
@@ -39472,6 +40477,134 @@ export type $OpenApiTs = {
                  * 409
                  */
                 409: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 429
+                 */
+                429: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 500
+                 */
+                500: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 502
+                 */
+                502: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 503
+                 */
+                503: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 504
+                 */
+                504: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+            };
+        };
+    };
+    '/api/v1/post/validate': {
+        post: {
+            req: PostValidateData;
+            res: {
+                /**
+                 * 200
+                 */
+                200: {
+                    valid: boolean;
+                    errors: Array<{
+                        /**
+                         * Platform the problem belongs to, or null when it concerns the whole post.
+                         */
+                        platform: 'TIKTOK' | 'YOUTUBE' | 'INSTAGRAM' | 'FACEBOOK' | 'TWITTER' | 'THREADS' | 'LINKEDIN' | 'PINTEREST' | 'REDDIT' | 'MASTODON' | 'DISCORD' | 'SLACK' | 'BLUESKY' | 'GOOGLE_BUSINESS' | 'SNAPCHAT' | null;
+                        /**
+                         * Field in the request body, e.g. `data.TWITTER.text`. Null for account, media and limit checks.
+                         */
+                        path: string | null;
+                        message: string;
+                    }>;
+                };
+                /**
+                 * 400
+                 */
+                400: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                    issues?: Array<{
+                        code?: 'invalid_type' | 'invalid_literal' | 'custom' | 'invalid_union' | 'invalid_union_discriminator' | 'invalid_enum_value' | 'unrecognized_keys' | 'invalid_arguments' | 'invalid_return_type' | 'invalid_date' | 'invalid_string' | 'too_small' | 'too_big' | 'invalid_intersection_types' | 'not_multiple_of' | 'not_finite' | null;
+                        message: string;
+                        path?: Array<(string | number)> | null;
+                    }> | null;
+                };
+                /**
+                 * 401
+                 */
+                401: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 403
+                 */
+                403: {
+                    statusCode?: number | null;
+                    message: string;
+                    /**
+                     * Machine-readable error type on some 4xx responses. Current values: RECONNECT_REQUIRED, TIKTOK_SHOP_RECONNECT_REQUIRED.
+                     */
+                    type?: string | null;
+                };
+                /**
+                 * 404
+                 */
+                404: {
                     statusCode?: number | null;
                     message: string;
                     /**
@@ -40764,7 +41897,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -41925,7 +43057,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -46642,7 +47773,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -46843,7 +47973,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -47039,7 +48168,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -47471,7 +48599,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -47789,7 +48916,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -48106,7 +49232,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -48305,7 +49430,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -48622,7 +49746,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -48820,7 +49943,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -48993,6 +50115,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -49155,6 +50281,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -49443,6 +50573,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -49605,6 +50739,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -49894,6 +51032,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -50056,6 +51198,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -50350,6 +51496,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -50512,6 +51662,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -50798,6 +51952,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -50960,6 +52118,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -51246,6 +52408,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -51408,6 +52574,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -51696,6 +52866,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -51858,6 +53032,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -52146,6 +53324,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -52308,6 +53490,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -52596,6 +53782,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -52758,6 +53948,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -53046,6 +54240,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -53208,6 +54406,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -53540,6 +54742,10 @@ export type $OpenApiTs = {
                                          * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                          */
                                         platformPostId?: string | null;
+                                        /**
+                                         * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                         */
+                                        oncePerPerson?: boolean;
                                     };
                                     steps: Array<({
     id?: string;
@@ -53702,6 +54908,10 @@ export type $OpenApiTs = {
                                          * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                          */
                                         platformPostId?: string | null;
+                                        /**
+                                         * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                         */
+                                        oncePerPerson?: boolean;
                                     };
                                     steps: Array<({
     id?: string;
@@ -53865,6 +55075,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -54098,7 +55312,6 @@ export type $OpenApiTs = {
                                         id?: string | null;
                                         name?: string | null;
                                         avatar?: string | null;
-                                        url?: string | null;
                                     } | null;
                                     metadata?: {
                                         allowImages?: boolean | null;
@@ -54314,7 +55527,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -54532,6 +55744,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -54694,6 +55910,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -54857,6 +56077,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -55090,7 +56314,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -55306,7 +56529,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -55521,6 +56743,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -55683,6 +56909,10 @@ export type $OpenApiTs = {
                                      * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                      */
                                     platformPostId?: string | null;
+                                    /**
+                                     * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                     */
+                                    oncePerPerson?: boolean;
                                 };
                                 steps: Array<({
     id?: string;
@@ -55846,6 +57076,10 @@ export type $OpenApiTs = {
                                  * The platform's own ID of the post to cover, for posts published outside bundle.social: Instagram media ID, TikTok video ID, or Facebook post ID as `{pageId}_{postId}`. Comment triggers only. Pass this or `postId`, not both.
                                  */
                                 platformPostId?: string | null;
+                                /**
+                                 * Run this flow at most once for each commenter, however many times they comment and on whichever post. Comment triggers only. A comment without an author ID from the platform is still answered.
+                                 */
+                                oncePerPerson?: boolean;
                             };
                             steps: Array<({
     id?: string;
@@ -56079,7 +57313,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -56295,7 +57528,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -56499,7 +57731,6 @@ export type $OpenApiTs = {
                                     id?: string | null;
                                     name?: string | null;
                                     avatar?: string | null;
-                                    url?: string | null;
                                 } | null;
                                 metadata?: {
                                     allowImages?: boolean | null;
@@ -56704,7 +57935,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -56907,7 +58137,6 @@ export type $OpenApiTs = {
                                 id?: string | null;
                                 name?: string | null;
                                 avatar?: string | null;
-                                url?: string | null;
                             } | null;
                             metadata?: {
                                 allowImages?: boolean | null;
@@ -71441,6 +72670,7 @@ export type $OpenApiTs = {
                     withAnalytics: boolean;
                     importCarousels: boolean;
                     onlyLatest: boolean;
+                    includeOlder: boolean;
                     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
                     mediaType?: 'VIDEO' | 'IMAGE' | null;
                     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -71586,6 +72816,7 @@ export type $OpenApiTs = {
                         withAnalytics: boolean;
                         importCarousels: boolean;
                         onlyLatest: boolean;
+                        includeOlder: boolean;
                         surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
                         mediaType?: 'VIDEO' | 'IMAGE' | null;
                         status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -71722,6 +72953,7 @@ export type $OpenApiTs = {
                     withAnalytics: boolean;
                     importCarousels: boolean;
                     onlyLatest: boolean;
+                    includeOlder: boolean;
                     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
                     mediaType?: 'VIDEO' | 'IMAGE' | null;
                     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';
@@ -72130,6 +73362,7 @@ export type $OpenApiTs = {
                     withAnalytics: boolean;
                     importCarousels: boolean;
                     onlyLatest: boolean;
+                    includeOlder: boolean;
                     surface?: 'PROFILE_GRID' | 'NON_GRID' | 'STORY' | 'ALL' | null;
                     mediaType?: 'VIDEO' | 'IMAGE' | null;
                     status: 'PENDING' | 'FETCHING_POSTS' | 'FETCHING_ANALYTICS' | 'COMPLETED' | 'FAILED' | 'RATE_LIMITED';

@@ -1,3 +1,10 @@
+# [2.82.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.81.0...v2.82.0) (2026-12-30)
+
+
+### Features
+
+* send human agent replies and read how a subscription is billed ([#183](https://github.com/bundleglobal/bundlesocial-node/issues/183)) ([569c0d4](https://github.com/bundleglobal/bundlesocial-node/commit/569c0d4ca6e57097b0acab1a2091de7154c6970b))
+
 # [2.81.0](https://github.com/bundleglobal/bundlesocial-node/compare/v2.80.0...v2.81.0) (2026-12-29)
 
 

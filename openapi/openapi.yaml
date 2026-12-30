@@ -753,6 +753,11 @@ paths:
                           - past_due
                           - unpaid
                           - paused
+                      collectionMethod:
+                        type: string
+                        enum:
+                          - charge_automatically
+                          - send_invoice
                       metadata:
                         type: object
                         properties: {}
@@ -941,6 +946,7 @@ paths:
                       - organizationId
                       - stripeSubscriptionId
                       - status
+                      - collectionMethod
                       - stripePriceId
                       - tier
                       - billingInterval
@@ -55578,8 +55584,10 @@ paths:
     post:
       description: >-
         Send a message to the participant of a conversation. The platform reply
-        window must still be open. Returns 503 while messaging sending is
-        temporarily disabled.
+        window must still be open: 24 hours after the participant's last
+        message, or 7 days for a reply written by a person and sent with
+        `humanAgent: true`. Returns 503 while messaging sending is temporarily
+        disabled.
       summary: Send a conversation message
       tags: *ref_9
       parameters:
@@ -55839,6 +55847,14 @@ paths:
                 replyToMessageId:
                   type: string
                   minLength: 1
+                humanAgent:
+                  type: boolean
+                  description: >-
+                    Instagram and Facebook only. Set to `true` when a person
+                    wrote this reply, never for automated or AI-generated
+                    messages: it extends the reply window from 24 hours to 7
+                    days after the participant's last message, using Meta's
+                    `HUMAN_AGENT` tag.
               required:
                 - content
       responses:
@@ -93569,6 +93585,14 @@ paths:
                           maxItems: 10
                       required:
                         - cards
+                humanAgent:
+                  type: boolean
+                  description: >-
+                    Instagram and Facebook only. Set to `true` when a person
+                    wrote this reply, never for automated or AI-generated
+                    messages: it extends the reply window from 24 hours to 7
+                    days after the participant's last message, using Meta's
+                    `HUMAN_AGENT` tag.
               required:
                 - message
       responses:

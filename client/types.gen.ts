@@ -3081,6 +3081,7 @@ export type OrganizationGetOrganizationResponse = {
             quantity: number;
         }> | null;
         status: 'trialing' | 'active' | 'canceled' | 'incomplete' | 'incomplete_expired' | 'past_due' | 'unpaid' | 'paused';
+        collectionMethod: 'charge_automatically' | 'send_invoice';
         metadata?: unknown;
         stripePriceId: string;
         tier: 'PRO' | 'BUSINESS';
@@ -16954,6 +16955,10 @@ export type ConversationSendMessageData = {
             };
         };
         replyToMessageId?: string;
+        /**
+         * Instagram and Facebook only. Set to `true` when a person wrote this reply, never for automated or AI-generated messages: it extends the reply window from 24 hours to 7 days after the participant's last message, using Meta's `HUMAN_AGENT` tag.
+         */
+        humanAgent?: boolean;
     };
 };
 
@@ -25008,6 +25013,10 @@ export type AutomationSendRichMessageData = {
                 }>;
             };
         };
+        /**
+         * Instagram and Facebook only. Set to `true` when a person wrote this reply, never for automated or AI-generated messages: it extends the reply window from 24 hours to 7 days after the participant's last message, using Meta's `HUMAN_AGENT` tag.
+         */
+        humanAgent?: boolean;
     };
 };
 
@@ -28735,6 +28744,7 @@ export type $OpenApiTs = {
                             quantity: number;
                         }> | null;
                         status: 'trialing' | 'active' | 'canceled' | 'incomplete' | 'incomplete_expired' | 'past_due' | 'unpaid' | 'paused';
+                        collectionMethod: 'charge_automatically' | 'send_invoice';
                         metadata?: unknown;
                         stripePriceId: string;
                         tier: 'PRO' | 'BUSINESS';

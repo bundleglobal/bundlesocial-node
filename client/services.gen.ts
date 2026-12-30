@@ -2382,7 +2382,7 @@ export class ConversationService {
     
     /**
      * Send a conversation message
-     * Send a message to the participant of a conversation. The platform reply window must still be open. Returns 503 while messaging sending is temporarily disabled.
+     * Send a message to the participant of a conversation. The platform reply window must still be open: 24 hours after the participant's last message, or 7 days for a reply written by a person and sent with `humanAgent: true`. Returns 503 while messaging sending is temporarily disabled.
      * @param data The data for the request.
      * @param data.id
      * @param data.requestBody Body
